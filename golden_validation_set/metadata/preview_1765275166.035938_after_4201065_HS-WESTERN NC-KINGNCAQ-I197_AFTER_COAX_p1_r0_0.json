@@ -1,0 +1,26 @@
+{
+  "frame_id": "preview_1765275166.035938_after_4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_COAX_p1_r0_0",
+  "job_id": "preview_1765275166.035938",
+  "job_name": "4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_COAX",
+  "pdf_type": "after",
+  "page_number": 1,
+  "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_COAX_p1_r0_0.png",
+  "text_json_path": "preview_results/preview_1765275166.035938/after/4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_COAX_page_1.text.json",
+  "complexity_score": 0.07137639267557624,
+  "stratum": "low_complexity",
+  "regions": [
+    {
+      "region_id": "r0_0",
+      "x": 0,
+      "y": 0,
+      "width": 1650,
+      "height": 1275,
+      "text_block_count": 45
+    }
+  ],
+  "provenance": {
+    "preview_dir": "preview_results/preview_1765275166.035938",
+    "structure_type": "preview_results"
+  },
+  "exported_at": "2025-12-10T10:58:35.303391"
+}

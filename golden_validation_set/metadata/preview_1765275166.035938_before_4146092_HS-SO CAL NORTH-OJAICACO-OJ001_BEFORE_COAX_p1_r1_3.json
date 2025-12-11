@@ -1,0 +1,26 @@
+{
+  "frame_id": "preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX_p1_r1_3",
+  "job_id": "preview_1765275166.035938",
+  "job_name": "4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX",
+  "pdf_type": "before",
+  "page_number": 1,
+  "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX_p1_r1_3.png",
+  "text_json_path": "preview_results/preview_1765275166.035938/before/4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX_page_1.text.json",
+  "complexity_score": 0.0835214201409561,
+  "stratum": "medium_complexity",
+  "regions": [
+    {
+      "region_id": "r1_3",
+      "x": 3825,
+      "y": 1650,
+      "width": 1275,
+      "height": 1650,
+      "text_block_count": 41
+    }
+  ],
+  "provenance": {
+    "preview_dir": "preview_results/preview_1765275166.035938",
+    "structure_type": "preview_results"
+  },
+  "exported_at": "2025-12-10T10:58:29.346142"
+}

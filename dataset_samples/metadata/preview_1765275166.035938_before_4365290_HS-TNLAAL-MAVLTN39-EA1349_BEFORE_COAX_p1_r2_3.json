@@ -1,0 +1,45 @@
+{
+  "frame_id": "preview_1765275166.035938_before_4365290_HS-TNLAAL-MAVLTN39-EA1349_BEFORE_COAX_p1_r2_3",
+  "job_id": "preview_1765275166.035938",
+  "job_name": "4365290_HS-TNLAAL-MAVLTN39-EA1349_BEFORE_COAX",
+  "pdf_type": "before",
+  "page_number": 1,
+  "image_path": "dataset_samples/frames/preview_1765275166.035938_before_4365290_HS-TNLAAL-MAVLTN39-EA1349_BEFORE_COAX_p1_r2_3.png",
+  "text_json_path": "preview_results/preview_1765275166.035938/before/4365290_HS-TNLAAL-MAVLTN39-EA1349_BEFORE_COAX_page_1.text.json",
+  "complexity_score": 0.019630946924158565,
+  "stratum": "low_complexity",
+  "regions": [
+    {
+      "region_id": "r2_3",
+      "x": 4950,
+      "y": 2550,
+      "width": 1650,
+      "height": 1275,
+      "complexity": {
+        "edge_density": 0.005518716577540107,
+        "color_variance": 8.245956222062704,
+        "text_density": 0.011883541295306001,
+        "symbol_density": 0.0,
+        "gradient_magnitude": 0.012383867084792458,
+        "contrast_score": 0.00460266787558794,
+        "spatial_entropy": 0.02595365419983864
+      },
+      "text_block_count": 25,
+      "has_symbols": false
+    }
+  ],
+  "sampled_at": "2025-12-09T18:33:01.151000",
+  "sampling_reason": "stratified_sampling_8e8f3116d2ac",
+  "provenance": {
+    "preview_dir": "preview_results/preview_1765275166.035938",
+    "structure_type": "preview_results",
+    "discovered_at": "2025-12-09T18:29:51.763077",
+    "region_id": "r2_3",
+    "region_coords": {
+      "x": 4950,
+      "y": 2550,
+      "width": 1650,
+      "height": 1275
+    }
+  }
+}

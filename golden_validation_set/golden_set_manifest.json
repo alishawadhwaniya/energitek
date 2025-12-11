@@ -1,0 +1,1407 @@
+{
+  "golden_set_id": "golden_20251210_105835",
+  "created_at": "2025-12-10T10:58:35.309131",
+  "source_manifest": "dataset_samples/sampling_manifest_8e8f3116d2ac.json",
+  "total_region_candidates": 610,
+  "sampled_for_training": 250,
+  "remaining_candidates": 360,
+  "golden_count": 53,
+  "golden_percentage": 14.722222222222223,
+  "frames": [
+    {
+      "frame_id": "preview_1765275166.035938_before_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_BEFORE_FIBER_p1_r0_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4159083_HS-SO CAL NORTH-OJAICACO-OJ007_BEFORE_FIBER",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_BEFORE_FIBER_p1_r0_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4159083_HS-SO CAL NORTH-OJAICACO-OJ007_BEFORE_FIBER_page_1.text.json",
+      "complexity_score": 0.19273716215414516,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r0_3",
+          "x": 3825,
+          "y": 0,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 6
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:27.533569"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_FIBER_p1_r0_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_FIBER",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_FIBER_p1_r0_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_FIBER_page_1.text.json",
+      "complexity_score": 0.22266255064670332,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r0_0",
+          "x": 0,
+          "y": 0,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:27.685060"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_AFTER_COAX_p1_r2_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_AFTER_COAX_p1_r2_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.20550301294434473,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r2_2",
+          "x": 2550,
+          "y": 3300,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 210
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:27.848907"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_FIBER_p1_r1_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_FIBER",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_FIBER_p1_r1_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_FIBER_page_1.text.json",
+      "complexity_score": 0.15439609524675862,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r1_3",
+          "x": 4950,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 12
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:27.992271"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_COAX_p1_r2_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_COAX_p1_r2_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.16728751247885312,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r2_1",
+          "x": 1650,
+          "y": 2550,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 103
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:28.140133"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4365279_HS-TNLAAL-MAVLTN39-EA1335_BEFORE_COAX_p1_r0_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4365279_HS-TNLAAL-MAVLTN39-EA1335_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4365279_HS-TNLAAL-MAVLTN39-EA1335_BEFORE_COAX_p1_r0_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4365279_HS-TNLAAL-MAVLTN39-EA1335_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.14115562232796391,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r0_3",
+          "x": 4950,
+          "y": 0,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:28.295241"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_BEFORE_COAX_p1_r0_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4159083_HS-SO CAL NORTH-OJAICACO-OJ007_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_BEFORE_COAX_p1_r0_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4159083_HS-SO CAL NORTH-OJAICACO-OJ007_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.17459819439092655,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r0_3",
+          "x": 4950,
+          "y": 0,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:28.442563"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER_p1_r1_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER_p1_r1_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER_page_1.text.json",
+      "complexity_score": 0.14236213208593954,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r1_2",
+          "x": 3300,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:28.593404"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_AFTER_FIBER_p1_r2_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146092_HS-SO CAL NORTH-OJAICACO-OJ001_AFTER_FIBER",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_AFTER_FIBER_p1_r2_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4146092_HS-SO CAL NORTH-OJAICACO-OJ001_AFTER_FIBER_page_1.text.json",
+      "complexity_score": 0.15280977131647835,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r2_1",
+          "x": 1650,
+          "y": 2550,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 6
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:28.737096"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_COAX_p1_r3_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_COAX_p1_r3_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.1534072471507777,
+      "stratum": "high_complexity",
+      "regions": [
+        {
+          "region_id": "r3_2",
+          "x": 2550,
+          "y": 4950,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 40
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:28.893222"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_BEFORE_COAX_p1_r2_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_BEFORE_COAX_p1_r2_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.10364078461332635,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r2_0",
+          "x": 0,
+          "y": 2550,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 42
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:29.035910"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_COAX_p1_r2_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_COAX_p1_r2_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.10162052207964309,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r2_1",
+          "x": 1275,
+          "y": 3300,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 136
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:29.192125"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX_p1_r1_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX_p1_r1_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.0835214201409561,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_3",
+          "x": 3825,
+          "y": 1650,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 41
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:29.346142"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER_p1_r2_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER_p1_r2_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER_page_1.text.json",
+      "complexity_score": 0.12064825883988223,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r2_2",
+          "x": 3300,
+          "y": 2550,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 6
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:29.495842"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_AFTER_COAX_p1_r1_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_AFTER_COAX_p1_r1_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.09555246891343233,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_3",
+          "x": 4950,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 40
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:29.655027"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4146137_HS-SO CAL NORTH-OJAICACO-OJ010_AFTER_COAX_p1_r1_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146137_HS-SO CAL NORTH-OJAICACO-OJ010_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4146137_HS-SO CAL NORTH-OJAICACO-OJ010_AFTER_COAX_p1_r1_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4146137_HS-SO CAL NORTH-OJAICACO-OJ010_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.10802735371816728,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_1",
+          "x": 1650,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 19
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:29.810297"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_FIBER_p1_r2_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_FIBER",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_FIBER_p1_r2_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_FIBER_page_1.text.json",
+      "complexity_score": 0.08643493208069268,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r2_3",
+          "x": 3825,
+          "y": 3300,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 9
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:29.957181"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX_p1_r0_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX_p1_r0_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.13217810141756967,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r0_1",
+          "x": 1275,
+          "y": 0,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 14
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:30.110746"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_FIBER_p1_r1_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_FIBER",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_FIBER_p1_r1_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_FIBER_page_1.text.json",
+      "complexity_score": 0.0953788186386404,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_2",
+          "x": 2550,
+          "y": 1650,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 4
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:30.257496"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX_p1_r2_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX_p1_r2_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.09034617400004068,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r2_2",
+          "x": 3300,
+          "y": 2550,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 37
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:30.408400"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_FIBER_p1_r1_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_FIBER",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_FIBER_p1_r1_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_FIBER_page_1.text.json",
+      "complexity_score": 0.10825486443965465,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_0",
+          "x": 0,
+          "y": 1650,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 4
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:30.555216"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_COAX_p1_r1_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_COAX_p1_r1_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.11335020456091488,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_2",
+          "x": 3300,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 71
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:30.705091"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_AFTER_COAX_p1_r1_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_AFTER_COAX_p1_r1_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.1298189343739142,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_3",
+          "x": 3825,
+          "y": 1650,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 162
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:30.865559"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER_p1_r1_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER_p1_r1_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4146092_HS-SO CAL NORTH-OJAICACO-OJ001_BEFORE_FIBER_page_1.text.json",
+      "complexity_score": 0.08414739622918596,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_1",
+          "x": 1650,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:31.015626"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4131448_HS-SO CAL CENTRAL-BREACAYB-DB017W_AFTER_COAX_p1_r1_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131448_HS-SO CAL CENTRAL-BREACAYB-DB017W_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4131448_HS-SO CAL CENTRAL-BREACAYB-DB017W_AFTER_COAX_p1_r1_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4131448_HS-SO CAL CENTRAL-BREACAYB-DB017W_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.1219023529981674,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_2",
+          "x": 2550,
+          "y": 1650,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 104
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:31.180755"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_AFTER_FIBER_p1_r1_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146092_HS-SO CAL NORTH-OJAICACO-OJ001_AFTER_FIBER",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4146092_HS-SO CAL NORTH-OJAICACO-OJ001_AFTER_FIBER_p1_r1_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4146092_HS-SO CAL NORTH-OJAICACO-OJ001_AFTER_FIBER_page_1.text.json",
+      "complexity_score": 0.12005353203701533,
+      "stratum": "medium_complexity",
+      "regions": [
+        {
+          "region_id": "r1_0",
+          "x": 0,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 6
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:31.323834"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4365279_HS-TNLAAL-MAVLTN39-EA1335_BEFORE_COAX_p1_r2_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4365279_HS-TNLAAL-MAVLTN39-EA1335_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4365279_HS-TNLAAL-MAVLTN39-EA1335_BEFORE_COAX_p1_r2_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4365279_HS-TNLAAL-MAVLTN39-EA1335_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.005985204372013523,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r2_0",
+          "x": 0,
+          "y": 2550,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 8
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:31.476546"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_BEFORE_COAX_p1_r3_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_BEFORE_COAX_p1_r3_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.03178474409946632,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r3_3",
+          "x": 4950,
+          "y": 3825,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 3
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:31.615567"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4146137_HS-SO CAL NORTH-OJAICACO-OJ010_BEFORE_COAX_p1_r2_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146137_HS-SO CAL NORTH-OJAICACO-OJ010_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4146137_HS-SO CAL NORTH-OJAICACO-OJ010_BEFORE_COAX_p1_r2_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4146137_HS-SO CAL NORTH-OJAICACO-OJ010_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.0760578825588864,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r2_3",
+          "x": 4950,
+          "y": 2550,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 12
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:31.767863"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4131448_HS-SO CAL CENTRAL-BREACAYB-DB017W_AFTER_FIBER_p1_r3_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131448_HS-SO CAL CENTRAL-BREACAYB-DB017W_AFTER_FIBER",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4131448_HS-SO CAL CENTRAL-BREACAYB-DB017W_AFTER_FIBER_p1_r3_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4131448_HS-SO CAL CENTRAL-BREACAYB-DB017W_AFTER_FIBER_page_1.text.json",
+      "complexity_score": 0.07437685461987777,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r3_0",
+          "x": 0,
+          "y": 4950,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 3
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:31.926663"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_FIBER_p1_r2_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_FIBER",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_FIBER_p1_r2_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_FIBER_page_1.text.json",
+      "complexity_score": 0.07716772384790203,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r2_1",
+          "x": 1650,
+          "y": 2550,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 4
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:32.060926"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4375098_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30360_AFTER_COAX_p1_r1_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4375098_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30360_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4375098_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30360_AFTER_COAX_p1_r1_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4375098_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30360_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.034318225625893935,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_3",
+          "x": 3825,
+          "y": 1650,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:32.221322"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4146137_HS-SO CAL NORTH-OJAICACO-OJ010_BEFORE_COAX_p1_r1_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146137_HS-SO CAL NORTH-OJAICACO-OJ010_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4146137_HS-SO CAL NORTH-OJAICACO-OJ010_BEFORE_COAX_p1_r1_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4146137_HS-SO CAL NORTH-OJAICACO-OJ010_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.0670213525961082,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_0",
+          "x": 0,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 10
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:32.375116"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4159085_HS-SO CAL NORTH-OJAICACO-OJ024_BEFORE_COAX_p1_r1_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4159085_HS-SO CAL NORTH-OJAICACO-OJ024_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4159085_HS-SO CAL NORTH-OJAICACO-OJ024_BEFORE_COAX_p1_r1_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4159085_HS-SO CAL NORTH-OJAICACO-OJ024_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.07460766263921126,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_1",
+          "x": 1650,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 31
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:32.527472"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_COAX_p1_r3_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_COAX_p1_r3_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.006653991709357605,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r3_2",
+          "x": 3300,
+          "y": 3825,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 7
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:32.666132"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_BEFORE_COAX_p1_r1_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_BEFORE_COAX_p1_r1_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.014341458691445156,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_0",
+          "x": 0,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:32.810784"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX_p1_r3_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX_p1_r3_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.024003087659393275,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r3_1",
+          "x": 1650,
+          "y": 3825,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:32.963844"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4131369_HS-SO CAL CENTRAL-BREACAYB-DB002W_AFTER_COAX_p1_r2_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131369_HS-SO CAL CENTRAL-BREACAYB-DB002W_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4131369_HS-SO CAL CENTRAL-BREACAYB-DB002W_AFTER_COAX_p1_r2_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4131369_HS-SO CAL CENTRAL-BREACAYB-DB002W_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.08140253517316196,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r2_1",
+          "x": 1275,
+          "y": 3300,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 53
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:33.114339"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_FIBER_p1_r3_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_FIBER",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_FIBER_p1_r3_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_FIBER_page_1.text.json",
+      "complexity_score": 0.08137108375047156,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r3_1",
+          "x": 1650,
+          "y": 3825,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 4
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:33.257623"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4375100_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30362_BEFORE_COAX_p1_r2_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4375100_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30362_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4375100_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30362_BEFORE_COAX_p1_r2_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4375100_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30362_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.08098035110466036,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r2_3",
+          "x": 3825,
+          "y": 3300,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 14
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:33.410928"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4375098_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30360_BEFORE_COAX_p1_r1_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4375098_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30360_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4375098_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30360_BEFORE_COAX_p1_r1_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4375098_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30360_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.03349859276823565,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_3",
+          "x": 3825,
+          "y": 1650,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:33.556365"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4201081_HS-WESTERN NC-KINGNCAQ-I198_AFTER_FIBER_p1_r1_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4201081_HS-WESTERN NC-KINGNCAQ-I198_AFTER_FIBER",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4201081_HS-WESTERN NC-KINGNCAQ-I198_AFTER_FIBER_p1_r1_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4201081_HS-WESTERN NC-KINGNCAQ-I198_AFTER_FIBER_page_1.text.json",
+      "complexity_score": 0.059841891468744884,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_1",
+          "x": 1650,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 3
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:33.693066"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4201081_HS-WESTERN NC-KINGNCAQ-I198_BEFORE_COAX_p1_r2_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4201081_HS-WESTERN NC-KINGNCAQ-I198_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4201081_HS-WESTERN NC-KINGNCAQ-I198_BEFORE_COAX_p1_r2_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4201081_HS-WESTERN NC-KINGNCAQ-I198_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.05033315371223198,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r2_2",
+          "x": 2550,
+          "y": 3300,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 33
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:33.830223"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_FIBER_p1_r1_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_FIBER",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_FIBER_p1_r1_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4131389_HS-SO CAL CENTRAL-BREACAYB-DB007W_BEFORE_FIBER_page_1.text.json",
+      "complexity_score": 0.030973614753448498,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_0",
+          "x": 0,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 3
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:33.979479"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_COAX_p1_r0_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_COAX_p1_r0_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.011274114115123616,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r0_3",
+          "x": 4950,
+          "y": 0,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:34.126313"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4146159_HS-SO CAL NORTH-OJAICACO-OJ048_AFTER_COAX_p1_r1_1",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4146159_HS-SO CAL NORTH-OJAICACO-OJ048_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4146159_HS-SO CAL NORTH-OJAICACO-OJ048_AFTER_COAX_p1_r1_1.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4146159_HS-SO CAL NORTH-OJAICACO-OJ048_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.038323297977348014,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_1",
+          "x": 1650,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 28
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:34.275248"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_BEFORE_FIBER_p1_r2_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_BEFORE_FIBER",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_BEFORE_FIBER_p1_r2_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4133879_HS-SO CAL CENTRAL-BREACAYB-DB044_BEFORE_FIBER_page_1.text.json",
+      "complexity_score": 0.06879963815358092,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r2_3",
+          "x": 4950,
+          "y": 2550,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 3
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:34.427130"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4131369_HS-SO CAL CENTRAL-BREACAYB-DB002W_AFTER_COAX_p1_r1_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131369_HS-SO CAL CENTRAL-BREACAYB-DB002W_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4131369_HS-SO CAL CENTRAL-BREACAYB-DB002W_AFTER_COAX_p1_r1_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4131369_HS-SO CAL CENTRAL-BREACAYB-DB002W_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.07675591309680337,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_3",
+          "x": 3825,
+          "y": 1650,
+          "width": 1275,
+          "height": 1650,
+          "text_block_count": 71
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:34.577773"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX_p1_r0_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX_p1_r0_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.05381296970776242,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r0_2",
+          "x": 3300,
+          "y": 0,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 10
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:34.731675"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX_p1_r1_3",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX_p1_r1_3.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.07602060038133177,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r1_3",
+          "x": 4950,
+          "y": 1275,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 27
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:34.878080"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_before_4365290_HS-TNLAAL-MAVLTN39-EA1349_BEFORE_COAX_p1_r0_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4365290_HS-TNLAAL-MAVLTN39-EA1349_BEFORE_COAX",
+      "pdf_type": "before",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4365290_HS-TNLAAL-MAVLTN39-EA1349_BEFORE_COAX_p1_r0_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/before/4365290_HS-TNLAAL-MAVLTN39-EA1349_BEFORE_COAX_page_1.text.json",
+      "complexity_score": 0.005757693677271953,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r0_0",
+          "x": 0,
+          "y": 0,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 5
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:35.022258"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_COAX_p1_r0_2",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_COAX_p1_r0_2.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4124458_HS-SO CAL NORTH-HRBHCAAG-MB034A_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.04160036618703822,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r0_2",
+          "x": 3300,
+          "y": 0,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 16
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:35.166735"
+    },
+    {
+      "frame_id": "preview_1765275166.035938_after_4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_COAX_p1_r0_0",
+      "job_id": "preview_1765275166.035938",
+      "job_name": "4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_COAX",
+      "pdf_type": "after",
+      "page_number": 1,
+      "image_path": "golden_validation_set/frames/preview_1765275166.035938_after_4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_COAX_p1_r0_0.png",
+      "text_json_path": "preview_results/preview_1765275166.035938/after/4201065_HS-WESTERN NC-KINGNCAQ-I197_AFTER_COAX_page_1.text.json",
+      "complexity_score": 0.07137639267557624,
+      "stratum": "low_complexity",
+      "regions": [
+        {
+          "region_id": "r0_0",
+          "x": 0,
+          "y": 0,
+          "width": 1650,
+          "height": 1275,
+          "text_block_count": 45
+        }
+      ],
+      "provenance": {
+        "preview_dir": "preview_results/preview_1765275166.035938",
+        "structure_type": "preview_results"
+      },
+      "exported_at": "2025-12-10T10:58:35.303391"
+    }
+  ],
+  "stratum_distribution": {
+    "high_complexity": 10,
+    "medium_complexity": 16,
+    "low_complexity": 27
+  },
+  "before_after_split": {
+    "before": 29,
+    "after": 24
+  },
+  "complexity_stats": {
+    "mean": 0.08962709088578191,
+    "median": 0.08140253517316196,
+    "std": 0.05178022456019476,
+    "min": 0.005757693677271953,
+    "max": 0.22266255064670332
+  },
+  "isolation_guarantee": "ZERO_OVERLAP: Golden set regions never used in training"
+}

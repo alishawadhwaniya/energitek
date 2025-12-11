@@ -1,0 +1,26 @@
+{
+  "frame_id": "preview_1765275166.035938_before_4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_COAX_p1_r3_2",
+  "job_id": "preview_1765275166.035938",
+  "job_name": "4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_COAX",
+  "pdf_type": "before",
+  "page_number": 1,
+  "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_COAX_p1_r3_2.png",
+  "text_json_path": "preview_results/preview_1765275166.035938/before/4367321_HS-TNLAAL-MAVLTN39-EA1263_BEFORE_COAX_page_1.text.json",
+  "complexity_score": 0.006653991709357605,
+  "stratum": "low_complexity",
+  "regions": [
+    {
+      "region_id": "r3_2",
+      "x": 3300,
+      "y": 3825,
+      "width": 1650,
+      "height": 1275,
+      "text_block_count": 7
+    }
+  ],
+  "provenance": {
+    "preview_dir": "preview_results/preview_1765275166.035938",
+    "structure_type": "preview_results"
+  },
+  "exported_at": "2025-12-10T10:58:32.666132"
+}

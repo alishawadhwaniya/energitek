@@ -1,0 +1,26 @@
+{
+  "frame_id": "preview_1765275166.035938_before_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX_p1_r0_2",
+  "job_id": "preview_1765275166.035938",
+  "job_name": "4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX",
+  "pdf_type": "before",
+  "page_number": 1,
+  "image_path": "golden_validation_set/frames/preview_1765275166.035938_before_4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX_p1_r0_2.png",
+  "text_json_path": "preview_results/preview_1765275166.035938/before/4131451_HS-SO CAL CENTRAL-BREACAYB-DB018W_BEFORE_COAX_page_1.text.json",
+  "complexity_score": 0.05381296970776242,
+  "stratum": "low_complexity",
+  "regions": [
+    {
+      "region_id": "r0_2",
+      "x": 3300,
+      "y": 0,
+      "width": 1650,
+      "height": 1275,
+      "text_block_count": 10
+    }
+  ],
+  "provenance": {
+    "preview_dir": "preview_results/preview_1765275166.035938",
+    "structure_type": "preview_results"
+  },
+  "exported_at": "2025-12-10T10:58:34.731675"
+}

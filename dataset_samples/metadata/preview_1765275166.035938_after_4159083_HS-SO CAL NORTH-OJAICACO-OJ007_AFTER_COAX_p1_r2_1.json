@@ -1,0 +1,45 @@
+{
+  "frame_id": "preview_1765275166.035938_after_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX_p1_r2_1",
+  "job_id": "preview_1765275166.035938",
+  "job_name": "4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX",
+  "pdf_type": "after",
+  "page_number": 1,
+  "image_path": "dataset_samples/frames/preview_1765275166.035938_after_4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX_p1_r2_1.png",
+  "text_json_path": "preview_results/preview_1765275166.035938/after/4159083_HS-SO CAL NORTH-OJAICACO-OJ007_AFTER_COAX_page_1.text.json",
+  "complexity_score": 0.09078990958000255,
+  "stratum": "medium_complexity",
+  "regions": [
+    {
+      "region_id": "r2_1",
+      "x": 1650,
+      "y": 2550,
+      "width": 1650,
+      "height": 1275,
+      "complexity": {
+        "edge_density": 0.027638740344622697,
+        "color_variance": 29.50488811608696,
+        "text_density": 0.02281639928698752,
+        "symbol_density": 0.0,
+        "gradient_magnitude": 0.09976241817742501,
+        "contrast_score": 0.036841582506895065,
+        "spatial_entropy": 0.10991691797971725
+      },
+      "text_block_count": 48,
+      "has_symbols": false
+    }
+  ],
+  "sampled_at": "2025-12-09T18:32:41.184994",
+  "sampling_reason": "stratified_sampling_8e8f3116d2ac",
+  "provenance": {
+    "preview_dir": "preview_results/preview_1765275166.035938",
+    "structure_type": "preview_results",
+    "discovered_at": "2025-12-09T18:29:51.763593",
+    "region_id": "r2_1",
+    "region_coords": {
+      "x": 1650,
+      "y": 2550,
+      "width": 1650,
+      "height": 1275
+    }
+  }
+}

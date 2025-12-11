@@ -1,0 +1,45 @@
+{
+  "frame_id": "preview_1765275166.035938_after_4375100_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30362_AFTER_COAX_p1_r1_1",
+  "job_id": "preview_1765275166.035938",
+  "job_name": "4375100_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30362_AFTER_COAX",
+  "pdf_type": "after",
+  "page_number": 1,
+  "image_path": "dataset_samples/frames/preview_1765275166.035938_after_4375100_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30362_AFTER_COAX_p1_r1_1.png",
+  "text_json_path": "preview_results/preview_1765275166.035938/after/4375100_HS-GREENVILLE-TENNESSEE-MAVLTN39-E30362_AFTER_COAX_page_1.text.json",
+  "complexity_score": 0.08737961631267778,
+  "stratum": "medium_complexity",
+  "regions": [
+    {
+      "region_id": "r1_1",
+      "x": 1275,
+      "y": 1650,
+      "width": 1275,
+      "height": 1650,
+      "complexity": {
+        "edge_density": 0.013561972667855022,
+        "color_variance": 35.70212201835681,
+        "text_density": 0.006179441473559121,
+        "symbol_density": 0.0,
+        "gradient_magnitude": 0.06323483365408598,
+        "contrast_score": 0.027103129774332047,
+        "spatial_entropy": 0.12041553109884262
+      },
+      "text_block_count": 13,
+      "has_symbols": false
+    }
+  ],
+  "sampled_at": "2025-12-09T18:32:43.547494",
+  "sampling_reason": "stratified_sampling_8e8f3116d2ac",
+  "provenance": {
+    "preview_dir": "preview_results/preview_1765275166.035938",
+    "structure_type": "preview_results",
+    "discovered_at": "2025-12-09T18:29:51.763797",
+    "region_id": "r1_1",
+    "region_coords": {
+      "x": 1275,
+      "y": 1650,
+      "width": 1275,
+      "height": 1650
+    }
+  }
+}
