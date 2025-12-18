@@ -1,0 +1,43 @@
+{
+  "total_detections": 2,
+  "detections_by_type": {
+    "1x1node": 1,
+    "spice_can": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.43018099665641785,
+      "bbox": [
+        1898.0,
+        3528.0,
+        2432.0,
+        4237.0
+      ],
+      "center": [
+        2165.0,
+        3882.5
+      ],
+      "area": 378606.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "spice_can",
+      "confidence": 0.34346193075180054,
+      "bbox": [
+        1902.0,
+        4650.0,
+        2260.0,
+        4957.0
+      ],
+      "center": [
+        2081.0,
+        4803.5
+      ],
+      "area": 109906.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "total_detections": 6,
+  "detections_by_type": {
+    "90V powersupply": 1,
+    "two way splitter": 2,
+    "tap_2port": 1,
+    "tap_4port": 2
+  },
+  "symbols": [
+    {
+      "symbol_type": "90V powersupply",
+      "confidence": 0.5886808633804321,
+      "bbox": [
+        2467.0,
+        3191.0,
+        2614.0,
+        3336.0
+      ],
+      "center": [
+        2540.5,
+        3263.5
+      ],
+      "area": 21315.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.5419470071792603,
+      "bbox": [
+        874.0,
+        2597.0,
+        940.0,
+        2663.0
+      ],
+      "center": [
+        907.0,
+        2630.0
+      ],
+      "area": 4356.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.5076898336410522,
+      "bbox": [
+        2699.0,
+        3603.0,
+        2774.0,
+        3701.0
+      ],
+      "center": [
+        2736.5,
+        3652.0
+      ],
+      "area": 7350.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.40205252170562744,
+      "bbox": [
+        833.0,
+        2660.0,
+        903.0,
+        2740.0
+      ],
+      "center": [
+        868.0,
+        2700.0
+      ],
+      "area": 5600.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3285020887851715,
+      "bbox": [
+        1766.0,
+        2964.0,
+        1860.0,
+        3067.0
+      ],
+      "center": [
+        1813.0,
+        3015.5
+      ],
+      "area": 9682.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.31438755989074707,
+      "bbox": [
+        2574.0,
+        3673.0,
+        2644.0,
+        3749.0
+      ],
+      "center": [
+        2609.0,
+        3711.0
+      ],
+      "area": 5320.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

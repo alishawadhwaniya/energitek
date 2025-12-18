@@ -1,0 +1,61 @@
+{
+  "total_detections": 3,
+  "detections_by_type": {
+    "tap_2port": 1,
+    "tap_8port": 1,
+    "dual amplifier": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.44004130363464355,
+      "bbox": [
+        2817.0,
+        2868.0,
+        2898.0,
+        2960.0
+      ],
+      "center": [
+        2857.5,
+        2914.0
+      ],
+      "area": 7452.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.42925694584846497,
+      "bbox": [
+        3865.0,
+        2058.0,
+        4036.0,
+        2215.0
+      ],
+      "center": [
+        3950.5,
+        2136.5
+      ],
+      "area": 26847.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dual amplifier",
+      "confidence": 0.3521082103252411,
+      "bbox": [
+        3119.0,
+        1927.0,
+        3231.0,
+        2060.0
+      ],
+      "center": [
+        3175.0,
+        1993.5
+      ],
+      "area": 14896.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

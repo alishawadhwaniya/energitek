@@ -1,0 +1,43 @@
+{
+  "total_detections": 2,
+  "detections_by_type": {
+    "dc12": 1,
+    "1x1node": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.28248199820518494,
+      "bbox": [
+        5070.0,
+        2503.0,
+        5335.0,
+        2749.0
+      ],
+      "center": [
+        5202.5,
+        2626.0
+      ],
+      "area": 65190.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.2706351578235626,
+      "bbox": [
+        2698.0,
+        2501.0,
+        3902.0,
+        3785.0
+      ],
+      "center": [
+        3300.0,
+        3143.0
+      ],
+      "area": 1545936.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

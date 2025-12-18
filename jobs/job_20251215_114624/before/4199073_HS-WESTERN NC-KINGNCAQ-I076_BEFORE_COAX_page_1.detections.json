@@ -1,0 +1,43 @@
+{
+  "total_detections": 2,
+  "detections_by_type": {
+    "90V powersupply": 1,
+    "tap_2port": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "90V powersupply",
+      "confidence": 0.48212099075317383,
+      "bbox": [
+        4170.0,
+        3456.0,
+        4345.0,
+        3613.0
+      ],
+      "center": [
+        4257.5,
+        3534.5
+      ],
+      "area": 27475.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.3451789617538452,
+      "bbox": [
+        3109.0,
+        1410.0,
+        3209.0,
+        1506.0
+      ],
+      "center": [
+        3159.0,
+        1458.0
+      ],
+      "area": 9600.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

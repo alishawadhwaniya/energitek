@@ -1,0 +1,61 @@
+{
+  "total_detections": 3,
+  "detections_by_type": {
+    "60V powersupply": 1,
+    "tap_8port": 1,
+    "tap_4port": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "60V powersupply",
+      "confidence": 0.7372509241104126,
+      "bbox": [
+        3037.0,
+        3637.0,
+        3716.0,
+        4304.0
+      ],
+      "center": [
+        3376.5,
+        3970.5
+      ],
+      "area": 452893.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.6121281385421753,
+      "bbox": [
+        1365.0,
+        2994.0,
+        1591.0,
+        3212.0
+      ],
+      "center": [
+        1478.0,
+        3103.0
+      ],
+      "area": 49268.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3800126910209656,
+      "bbox": [
+        3266.0,
+        2643.0,
+        3532.0,
+        2822.0
+      ],
+      "center": [
+        3399.0,
+        2732.5
+      ],
+      "area": 47614.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

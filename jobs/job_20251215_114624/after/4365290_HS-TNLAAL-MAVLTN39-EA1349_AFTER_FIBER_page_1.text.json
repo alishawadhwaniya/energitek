@@ -1,0 +1,174 @@
+{
+  "pdf_name": "4365290_HS-TNLAAL-MAVLTN39-EA1349_AFTER_FIBER.pdf",
+  "page_number": 1,
+  "page_type": "vector",
+  "has_vector_text": true,
+  "ocr_applied": false,
+  "page_dimensions": {
+    "width": 2448.0,
+    "height": 3168.0
+  },
+  "text_block_count": 16,
+  "text_blocks": [
+    {
+      "text": "103'",
+      "x0": 1302.542236328125,
+      "y0": 2611.26953125,
+      "x1": 1464.1573486328125,
+      "y1": 2726.651123046875,
+      "confidence": 1.0,
+      "font_size": 76.91105651855469,
+      "font_name": "LiberationSans-Bold"
+    },
+    {
+      "text": "0",
+      "x0": 1140.779296875,
+      "y0": 790.9212646484375,
+      "x1": 1241.3970947265625,
+      "y1": 993.0955810546875,
+      "confidence": 1.0,
+      "font_size": 180.96726989746094,
+      "font_name": "LiberationSans"
+    },
+    {
+      "text": "71'",
+      "x0": 678.4954223632812,
+      "y0": 686.5782470703125,
+      "x1": 989.10009765625,
+      "y1": 993.5955200195312,
+      "confidence": 1.0,
+      "font_size": 180.9673309326172,
+      "font_name": "LiberationSans"
+    },
+    {
+      "text": "124'",
+      "x0": 2049.680419921875,
+      "y0": 371.5044250488281,
+      "x1": 2407.13525390625,
+      "y1": 611.0477905273438,
+      "confidence": 1.0,
+      "font_size": 180.96725463867188,
+      "font_name": "LiberationSans"
+    },
+    {
+      "text": "A1",
+      "x0": 163.0760040283203,
+      "y0": 1765.3829345703125,
+      "x1": 417.58233642578125,
+      "y1": 2051.31640625,
+      "confidence": 1.0,
+      "font_size": 208.1014862060547,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "FE1",
+      "x0": 1710.449951171875,
+      "y0": 920.584228515625,
+      "x1": 2092.103515625,
+      "y1": 1206.5068359375,
+      "confidence": 1.0,
+      "font_size": 208.0970001220703,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "PID:4365290",
+      "x0": 2119.0,
+      "y0": 455.9200134277344,
+      "x1": 2259.088134765625,
+      "y1": 488.89599609375,
+      "confidence": 1.0,
+      "font_size": 24.0,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "NODE:EA1349",
+      "x0": 2119.0,
+      "y0": 482.7040100097656,
+      "x1": 2280.400146484375,
+      "y1": 515.6799926757812,
+      "confidence": 1.0,
+      "font_size": 24.0,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "INSTANCE:TWKIWI",
+      "x0": 2119.0,
+      "y0": 509.48797607421875,
+      "x1": 2336.34423828125,
+      "y1": 542.4639892578125,
+      "confidence": 1.0,
+      "font_size": 24.0,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "BEFORE PRINT",
+      "x0": 2119.0,
+      "y0": 536.2720336914062,
+      "x1": 2296.360107421875,
+      "y1": 569.248046875,
+      "confidence": 1.0,
+      "font_size": 24.0,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "PG 1 OF 2",
+      "x0": 2119.0,
+      "y0": 563.0559692382812,
+      "x1": 2233.719970703125,
+      "y1": 596.031982421875,
+      "confidence": 1.0,
+      "font_size": 24.0,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "SPLICE #2",
+      "x0": 1828.0,
+      "y0": 1362.8802490234375,
+      "x1": 2006.092041015625,
+      "y1": 1412.343994140625,
+      "confidence": 1.0,
+      "font_size": 35.99992370605469,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "SPLICE #1",
+      "x0": 184.0,
+      "y0": 1248.8800048828125,
+      "x1": 362.0920104980469,
+      "y1": 1298.343994140625,
+      "confidence": 1.0,
+      "font_size": 36.0,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "HUB:MAVLTN39",
+      "x0": 181.0,
+      "y0": 2685.880126953125,
+      "x1": 453.052001953125,
+      "y1": 2735.343994140625,
+      "confidence": 1.0,
+      "font_size": 36.0,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "PANEL/PORT:NEEDS AUDIT",
+      "x0": 181.0,
+      "y0": 2726.05615234375,
+      "x1": 661.095947265625,
+      "y1": 2775.52001953125,
+      "confidence": 1.0,
+      "font_size": 36.0,
+      "font_name": "Helvetica"
+    },
+    {
+      "text": "MUX LOCATION",
+      "x0": 1640.959228515625,
+      "y0": 690.4900512695312,
+      "x1": 1914.99365234375,
+      "y1": 739.9544677734375,
+      "confidence": 1.0,
+      "font_size": 36.00031280517578,
+      "font_name": "Helvetica"
+    }
+  ]
+}

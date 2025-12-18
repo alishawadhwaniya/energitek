@@ -1,0 +1,108 @@
+{
+  "total_changes": 1,
+  "changes_by_type": {
+    "removed": 1
+  },
+  "changes_by_callout": {
+    "REMOVE_SPLITTER": 1
+  },
+  "changes": [
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        1659.0,
+        1537.5
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.291153222322464,
+        "bbox": [
+          1624.0,
+          1507.0,
+          1694.0,
+          1568.0
+        ],
+        "center": [
+          1659.0,
+          1537.5
+        ],
+        "area": 4270.0,
+        "associated_text": [
+          {
+            "text": "11",
+            "distance": 8.43516847066903,
+            "confidence": 1.0
+          },
+          {
+            "text": "3",
+            "distance": 40.42599893251103,
+            "confidence": 1.0
+          },
+          {
+            "text": "980",
+            "distance": 58.21027980101902,
+            "confidence": 1.0
+          },
+          {
+            "text": "81'",
+            "distance": 62.891145619346254,
+            "confidence": 1.0
+          },
+          {
+            "text": "73'",
+            "distance": 68.44636315088114,
+            "confidence": 1.0
+          },
+          {
+            "text": "75",
+            "distance": 81.17985561307736,
+            "confidence": 1.0
+          },
+          {
+            "text": "985",
+            "distance": 88.4542973511351,
+            "confidence": 1.0
+          },
+          {
+            "text": "970",
+            "distance": 89.78421127991277,
+            "confidence": 1.0
+          },
+          {
+            "text": "E9",
+            "distance": 90.38207148422852,
+            "confidence": 1.0
+          },
+          {
+            "text": "8",
+            "distance": 92.3465840119603,
+            "confidence": 1.0
+          },
+          {
+            "text": "975",
+            "distance": 96.23240115716796,
+            "confidence": 1.0
+          },
+          {
+            "text": "20",
+            "distance": 97.13833196545453,
+            "confidence": 1.0
+          },
+          {
+            "text": "8",
+            "distance": 97.56811655010712,
+            "confidence": 1.0
+          }
+        ],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    }
+  ]
+}

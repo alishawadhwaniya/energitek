@@ -1,0 +1,42 @@
+{
+  "total_changes": 1,
+  "changes_by_type": {
+    "removed": 1
+  },
+  "changes_by_callout": {
+    "REMOVE_TERM": 1
+  },
+  "changes": [
+    {
+      "change_type": "removed",
+      "equipment_type": "terminator",
+      "location": [
+        5786.5,
+        615.0
+      ],
+      "callout": "REMOVE_TERM",
+      "notes": [
+        "Remove terminator"
+      ],
+      "before_symbol": {
+        "symbol_type": "terminator",
+        "confidence": 0.3506465256214142,
+        "bbox": [
+          5743.0,
+          572.0,
+          5830.0,
+          658.0
+        ],
+        "center": [
+          5786.5,
+          615.0
+        ],
+        "area": 7482.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    }
+  ]
+}

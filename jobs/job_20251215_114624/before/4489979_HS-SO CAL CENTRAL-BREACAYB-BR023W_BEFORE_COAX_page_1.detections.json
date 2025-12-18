@@ -1,0 +1,957 @@
+{
+  "total_detections": 48,
+  "detections_by_type": {
+    "dc8": 5,
+    "tap_4port": 13,
+    "tap_2port": 14,
+    "tap_8port": 5,
+    "90V powersupply": 1,
+    "two way splitter": 8,
+    "dual amplifier": 1,
+    "splice block": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "dc8",
+      "confidence": 0.6165677309036255,
+      "bbox": [
+        3268.0,
+        4277.0,
+        3358.0,
+        4362.0
+      ],
+      "center": [
+        3313.0,
+        4319.5
+      ],
+      "area": 7650.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.5583223104476929,
+      "bbox": [
+        394.0,
+        3578.0,
+        479.0,
+        3686.0
+      ],
+      "center": [
+        436.5,
+        3632.0
+      ],
+      "area": 9180.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.5544297695159912,
+      "bbox": [
+        2678.0,
+        5253.0,
+        2766.0,
+        5358.0
+      ],
+      "center": [
+        2722.0,
+        5305.5
+      ],
+      "area": 9240.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.5413039922714233,
+      "bbox": [
+        2102.0,
+        3784.0,
+        2173.0,
+        3863.0
+      ],
+      "center": [
+        2137.5,
+        3823.5
+      ],
+      "area": 5609.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.5408267974853516,
+      "bbox": [
+        1759.0,
+        3158.0,
+        1840.0,
+        3258.0
+      ],
+      "center": [
+        1799.5,
+        3208.0
+      ],
+      "area": 8100.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.530596137046814,
+      "bbox": [
+        3576.0,
+        4375.0,
+        3662.0,
+        4471.0
+      ],
+      "center": [
+        3619.0,
+        4423.0
+      ],
+      "area": 8256.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.5282808542251587,
+      "bbox": [
+        3149.0,
+        5299.0,
+        3240.0,
+        5402.0
+      ],
+      "center": [
+        3194.5,
+        5350.5
+      ],
+      "area": 9373.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.5178985595703125,
+      "bbox": [
+        1515.0,
+        2531.0,
+        1589.0,
+        2634.0
+      ],
+      "center": [
+        1552.0,
+        2582.5
+      ],
+      "area": 7622.0,
+      "associated_text": [
+        {
+          "text": "11",
+          "distance": 19.739767925276706,
+          "confidence": 1.0
+        },
+        {
+          "text": "E29",
+          "distance": 34.24886342220893,
+          "confidence": 1.0
+        },
+        {
+          "text": "155'",
+          "distance": 48.75722824823776,
+          "confidence": 1.0
+        },
+        {
+          "text": "552",
+          "distance": 85.62163029354281,
+          "confidence": 1.0
+        },
+        {
+          "text": "546",
+          "distance": 87.34695392792615,
+          "confidence": 1.0
+        },
+        {
+          "text": "137'",
+          "distance": 89.22296100522823,
+          "confidence": 1.0
+        },
+        {
+          "text": "558",
+          "distance": 90.60182047501128,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": "11"
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.5155057907104492,
+      "bbox": [
+        3424.0,
+        2848.0,
+        3519.0,
+        2947.0
+      ],
+      "center": [
+        3471.5,
+        2897.5
+      ],
+      "area": 9405.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "90V powersupply",
+      "confidence": 0.5112929344177246,
+      "bbox": [
+        2746.0,
+        3711.0,
+        2982.0,
+        3974.0
+      ],
+      "center": [
+        2864.0,
+        3842.5
+      ],
+      "area": 62068.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.5081987380981445,
+      "bbox": [
+        2089.0,
+        4440.0,
+        2174.0,
+        4530.0
+      ],
+      "center": [
+        2131.5,
+        4485.0
+      ],
+      "area": 7650.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.49973249435424805,
+      "bbox": [
+        3737.0,
+        1767.0,
+        3808.0,
+        1853.0
+      ],
+      "center": [
+        3772.5,
+        1810.0
+      ],
+      "area": 6106.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.4961946904659271,
+      "bbox": [
+        1306.0,
+        3008.0,
+        1373.0,
+        3084.0
+      ],
+      "center": [
+        1339.5,
+        3046.0
+      ],
+      "area": 5092.0,
+      "associated_text": [
+        {
+          "text": "4",
+          "distance": 83.63163658513167,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": "4"
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.49507442116737366,
+      "bbox": [
+        1729.0,
+        1147.0,
+        1822.0,
+        1237.0
+      ],
+      "center": [
+        1775.5,
+        1192.0
+      ],
+      "area": 8370.0,
+      "associated_text": [
+        {
+          "text": "2",
+          "distance": 19.193495022876775,
+          "confidence": 1.0
+        },
+        {
+          "text": "20",
+          "distance": 28.97364825926187,
+          "confidence": 1.0
+        },
+        {
+          "text": "139'",
+          "distance": 72.04803595593057,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.4913310408592224,
+      "bbox": [
+        2654.0,
+        5757.0,
+        2736.0,
+        5854.0
+      ],
+      "center": [
+        2695.0,
+        5805.5
+      ],
+      "area": 7954.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.4848576784133911,
+      "bbox": [
+        2789.0,
+        4178.0,
+        2887.0,
+        4309.0
+      ],
+      "center": [
+        2838.0,
+        4243.5
+      ],
+      "area": 12838.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc8",
+      "confidence": 0.4840773344039917,
+      "bbox": [
+        2353.0,
+        3877.0,
+        2448.0,
+        3979.0
+      ],
+      "center": [
+        2400.5,
+        3928.0
+      ],
+      "area": 9690.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.4697722792625427,
+      "bbox": [
+        2489.0,
+        1109.0,
+        2566.0,
+        1189.0
+      ],
+      "center": [
+        2527.5,
+        1149.0
+      ],
+      "area": 6160.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.4600048363208771,
+      "bbox": [
+        2711.0,
+        1016.0,
+        2796.0,
+        1114.0
+      ],
+      "center": [
+        2753.5,
+        1065.0
+      ],
+      "area": 8330.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dual amplifier",
+      "confidence": 0.45487767457962036,
+      "bbox": [
+        2833.0,
+        2542.0,
+        2948.0,
+        2675.0
+      ],
+      "center": [
+        2890.5,
+        2608.5
+      ],
+      "area": 15295.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.4463445544242859,
+      "bbox": [
+        3295.0,
+        4771.0,
+        3371.0,
+        4867.0
+      ],
+      "center": [
+        3333.0,
+        4819.0
+      ],
+      "area": 7296.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.446064829826355,
+      "bbox": [
+        3166.0,
+        5144.0,
+        3248.0,
+        5235.0
+      ],
+      "center": [
+        3207.0,
+        5189.5
+      ],
+      "area": 7462.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.4310052692890167,
+      "bbox": [
+        2145.0,
+        2993.0,
+        2235.0,
+        3113.0
+      ],
+      "center": [
+        2190.0,
+        3053.0
+      ],
+      "area": 10800.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.39984002709388733,
+      "bbox": [
+        2221.0,
+        2330.0,
+        2301.0,
+        2426.0
+      ],
+      "center": [
+        2261.0,
+        2378.0
+      ],
+      "area": 7680.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.3996862769126892,
+      "bbox": [
+        1523.0,
+        3058.0,
+        1609.0,
+        3154.0
+      ],
+      "center": [
+        1566.0,
+        3106.0
+      ],
+      "area": 8256.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.39667242765426636,
+      "bbox": [
+        1493.0,
+        3996.0,
+        1570.0,
+        4088.0
+      ],
+      "center": [
+        1531.5,
+        4042.0
+      ],
+      "area": 7084.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.37479159235954285,
+      "bbox": [
+        1365.0,
+        6027.0,
+        1450.0,
+        6141.0
+      ],
+      "center": [
+        1407.5,
+        6084.0
+      ],
+      "area": 9690.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.3742051422595978,
+      "bbox": [
+        3505.0,
+        4649.0,
+        3573.0,
+        4760.0
+      ],
+      "center": [
+        3539.0,
+        4704.5
+      ],
+      "area": 7548.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.3547080159187317,
+      "bbox": [
+        2071.0,
+        842.0,
+        2132.0,
+        923.0
+      ],
+      "center": [
+        2101.5,
+        882.5
+      ],
+      "area": 4941.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.3542591631412506,
+      "bbox": [
+        3459.0,
+        4788.0,
+        3553.0,
+        4890.0
+      ],
+      "center": [
+        3506.0,
+        4839.0
+      ],
+      "area": 9588.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.3526947498321533,
+      "bbox": [
+        2350.0,
+        1177.0,
+        2417.0,
+        1291.0
+      ],
+      "center": [
+        2383.5,
+        1234.0
+      ],
+      "area": 7638.0,
+      "associated_text": [
+        {
+          "text": "A8",
+          "distance": 51.89938845201809,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": "8"
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.34023231267929077,
+      "bbox": [
+        3110.0,
+        3735.0,
+        3198.0,
+        3862.0
+      ],
+      "center": [
+        3154.0,
+        3798.5
+      ],
+      "area": 11176.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.33863264322280884,
+      "bbox": [
+        2775.0,
+        2536.0,
+        2843.0,
+        2625.0
+      ],
+      "center": [
+        2809.0,
+        2580.5
+      ],
+      "area": 6052.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3342016339302063,
+      "bbox": [
+        813.0,
+        3770.0,
+        895.0,
+        3861.0
+      ],
+      "center": [
+        854.0,
+        3815.5
+      ],
+      "area": 7462.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.3252730965614319,
+      "bbox": [
+        2816.0,
+        5418.0,
+        2885.0,
+        5507.0
+      ],
+      "center": [
+        2850.5,
+        5462.5
+      ],
+      "area": 6141.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc8",
+      "confidence": 0.3167569637298584,
+      "bbox": [
+        2243.0,
+        803.0,
+        2324.0,
+        890.0
+      ],
+      "center": [
+        2283.5,
+        846.5
+      ],
+      "area": 7047.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.3118008077144623,
+      "bbox": [
+        1689.0,
+        2140.0,
+        1762.0,
+        2244.0
+      ],
+      "center": [
+        1725.5,
+        2192.0
+      ],
+      "area": 7592.0,
+      "associated_text": [
+        {
+          "text": "11",
+          "distance": 67.48253269997402,
+          "confidence": 1.0
+        },
+        {
+          "text": "21",
+          "distance": 69.95782649867148,
+          "confidence": 1.0
+        },
+        {
+          "text": "47'",
+          "distance": 83.69910451118196,
+          "confidence": 1.0
+        },
+        {
+          "text": "E31",
+          "distance": 86.51042471819281,
+          "confidence": 1.0
+        },
+        {
+          "text": "40'",
+          "distance": 95.43747594152087,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": "11"
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.3086729347705841,
+      "bbox": [
+        2452.0,
+        5749.0,
+        2515.0,
+        5837.0
+      ],
+      "center": [
+        2483.5,
+        5793.0
+      ],
+      "area": 5544.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.3077341318130493,
+      "bbox": [
+        1517.0,
+        5707.0,
+        1603.0,
+        5817.0
+      ],
+      "center": [
+        1560.0,
+        5762.0
+      ],
+      "area": 9460.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.3012467920780182,
+      "bbox": [
+        2885.0,
+        4780.0,
+        2963.0,
+        4881.0
+      ],
+      "center": [
+        2924.0,
+        4830.5
+      ],
+      "area": 7878.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2882271707057953,
+      "bbox": [
+        1232.0,
+        3937.0,
+        1317.0,
+        4056.0
+      ],
+      "center": [
+        1274.5,
+        3996.5
+      ],
+      "area": 10115.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc8",
+      "confidence": 0.26739585399627686,
+      "bbox": [
+        3707.0,
+        3990.0,
+        3761.0,
+        4101.0
+      ],
+      "center": [
+        3734.0,
+        4045.5
+      ],
+      "area": 5994.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.26690107583999634,
+      "bbox": [
+        1332.0,
+        2945.0,
+        1413.0,
+        3026.0
+      ],
+      "center": [
+        1372.5,
+        2985.5
+      ],
+      "area": 6561.0,
+      "associated_text": [
+        {
+          "text": "1154",
+          "distance": 32.2406487020865,
+          "confidence": 1.0
+        },
+        {
+          "text": "4",
+          "distance": 32.89108006242969,
+          "confidence": 1.0
+        },
+        {
+          "text": "1148",
+          "distance": 39.1421698092651,
+          "confidence": 1.0
+        },
+        {
+          "text": "87'",
+          "distance": 45.07931800487535,
+          "confidence": 1.0
+        },
+        {
+          "text": "1140",
+          "distance": 50.11101624041297,
+          "confidence": 1.0
+        },
+        {
+          "text": "1134",
+          "distance": 61.052783549813206,
+          "confidence": 1.0
+        },
+        {
+          "text": "E25",
+          "distance": 82.69438176117838,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.26287248730659485,
+      "bbox": [
+        3376.0,
+        5729.0,
+        3453.0,
+        5821.0
+      ],
+      "center": [
+        3414.5,
+        5775.0
+      ],
+      "area": 7084.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.2581900954246521,
+      "bbox": [
+        1232.0,
+        3936.0,
+        1317.0,
+        4056.0
+      ],
+      "center": [
+        1274.5,
+        3996.0
+      ],
+      "area": 10200.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.25722500681877136,
+      "bbox": [
+        2597.0,
+        2026.0,
+        2661.0,
+        2098.0
+      ],
+      "center": [
+        2629.0,
+        2062.0
+      ],
+      "area": 4608.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc8",
+      "confidence": 0.2550918757915497,
+      "bbox": [
+        3872.0,
+        3992.0,
+        3960.0,
+        4061.0
+      ],
+      "center": [
+        3916.0,
+        4026.5
+      ],
+      "area": 6072.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2542823255062103,
+      "bbox": [
+        821.0,
+        4874.0,
+        905.0,
+        4976.0
+      ],
+      "center": [
+        863.0,
+        4925.0
+      ],
+      "area": 8568.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

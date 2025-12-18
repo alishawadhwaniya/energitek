@@ -1,0 +1,42 @@
+{
+  "total_changes": 1,
+  "changes_by_type": {
+    "added": 1
+  },
+  "changes_by_callout": {
+    "ADD_TERM": 1
+  },
+  "changes": [
+    {
+      "change_type": "added",
+      "equipment_type": "terminator",
+      "location": [
+        5227.0,
+        1403.0
+      ],
+      "callout": "ADD_TERM",
+      "notes": [
+        "Add terminator"
+      ],
+      "before_symbol": null,
+      "after_symbol": {
+        "symbol_type": "terminator",
+        "confidence": 0.32661134004592896,
+        "bbox": [
+          5191.0,
+          1367.0,
+          5263.0,
+          1439.0
+        ],
+        "center": [
+          5227.0,
+          1403.0
+        ],
+        "area": 5184.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "confidence": 1.0
+    }
+  ]
+}

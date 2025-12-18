@@ -1,0 +1,25 @@
+{
+  "total_detections": 1,
+  "detections_by_type": {
+    "1x1node": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.44157421588897705,
+      "bbox": [
+        3517.0,
+        886.0,
+        3961.0,
+        1216.0
+      ],
+      "center": [
+        3739.0,
+        1051.0
+      ],
+      "area": 146520.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

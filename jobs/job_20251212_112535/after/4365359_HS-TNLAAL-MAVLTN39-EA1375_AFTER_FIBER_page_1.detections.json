@@ -1,0 +1,67 @@
+{
+  "total_detections": 3,
+  "detections_by_type": {
+    "1x1node": 1,
+    "tap_4port": 1,
+    "dc12": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.6143310070037842,
+      "bbox": [
+        2290.0,
+        2160.0,
+        3040.0,
+        3178.0
+      ],
+      "center": [
+        2665.0,
+        2669.0
+      ],
+      "area": 763500.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.595691442489624,
+      "bbox": [
+        1947.0,
+        1463.0,
+        2297.0,
+        1769.0
+      ],
+      "center": [
+        2122.0,
+        1616.0
+      ],
+      "area": 107100.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.30160102248191833,
+      "bbox": [
+        455.0,
+        1854.0,
+        640.0,
+        2047.0
+      ],
+      "center": [
+        547.5,
+        1950.5
+      ],
+      "area": 35705.0,
+      "associated_text": [
+        {
+          "text": "12'",
+          "distance": 84.70914441392061,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": null
+    }
+  ]
+}

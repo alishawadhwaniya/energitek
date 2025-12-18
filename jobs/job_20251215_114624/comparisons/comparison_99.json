@@ -1,0 +1,311 @@
+{
+  "total_changes": 8,
+  "changes_by_type": {
+    "removed": 8
+  },
+  "changes_by_callout": {
+    "REMOVE_SPLITTER": 8
+  },
+  "changes": [
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        1775.5,
+        1192.0
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.49507442116737366,
+        "bbox": [
+          1729.0,
+          1147.0,
+          1822.0,
+          1237.0
+        ],
+        "center": [
+          1775.5,
+          1192.0
+        ],
+        "area": 8370.0,
+        "associated_text": [
+          {
+            "text": "2",
+            "distance": 19.193495022876775,
+            "confidence": 1.0
+          },
+          {
+            "text": "20",
+            "distance": 28.97364825926187,
+            "confidence": 1.0
+          },
+          {
+            "text": "139'",
+            "distance": 72.04803595593057,
+            "confidence": 1.0
+          }
+        ],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    },
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        2695.0,
+        5805.5
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.4913310408592224,
+        "bbox": [
+          2654.0,
+          5757.0,
+          2736.0,
+          5854.0
+        ],
+        "center": [
+          2695.0,
+          5805.5
+        ],
+        "area": 7954.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    },
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        2753.5,
+        1065.0
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.4600048363208771,
+        "bbox": [
+          2711.0,
+          1016.0,
+          2796.0,
+          1114.0
+        ],
+        "center": [
+          2753.5,
+          1065.0
+        ],
+        "area": 8330.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    },
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        3333.0,
+        4819.0
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.4463445544242859,
+        "bbox": [
+          3295.0,
+          4771.0,
+          3371.0,
+          4867.0
+        ],
+        "center": [
+          3333.0,
+          4819.0
+        ],
+        "area": 7296.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    },
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        3207.0,
+        5189.5
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.446064829826355,
+        "bbox": [
+          3166.0,
+          5144.0,
+          3248.0,
+          5235.0
+        ],
+        "center": [
+          3207.0,
+          5189.5
+        ],
+        "area": 7462.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    },
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        2261.0,
+        2378.0
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.39984002709388733,
+        "bbox": [
+          2221.0,
+          2330.0,
+          2301.0,
+          2426.0
+        ],
+        "center": [
+          2261.0,
+          2378.0
+        ],
+        "area": 7680.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    },
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        1372.5,
+        2985.5
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.26690107583999634,
+        "bbox": [
+          1332.0,
+          2945.0,
+          1413.0,
+          3026.0
+        ],
+        "center": [
+          1372.5,
+          2985.5
+        ],
+        "area": 6561.0,
+        "associated_text": [
+          {
+            "text": "1154",
+            "distance": 32.2406487020865,
+            "confidence": 1.0
+          },
+          {
+            "text": "4",
+            "distance": 32.89108006242969,
+            "confidence": 1.0
+          },
+          {
+            "text": "1148",
+            "distance": 39.1421698092651,
+            "confidence": 1.0
+          },
+          {
+            "text": "87'",
+            "distance": 45.07931800487535,
+            "confidence": 1.0
+          },
+          {
+            "text": "1140",
+            "distance": 50.11101624041297,
+            "confidence": 1.0
+          },
+          {
+            "text": "1134",
+            "distance": 61.052783549813206,
+            "confidence": 1.0
+          },
+          {
+            "text": "E25",
+            "distance": 82.69438176117838,
+            "confidence": 1.0
+          }
+        ],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    },
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        3414.5,
+        5775.0
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.26287248730659485,
+        "bbox": [
+          3376.0,
+          5729.0,
+          3453.0,
+          5821.0
+        ],
+        "center": [
+          3414.5,
+          5775.0
+        ],
+        "area": 7084.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    }
+  ]
+}

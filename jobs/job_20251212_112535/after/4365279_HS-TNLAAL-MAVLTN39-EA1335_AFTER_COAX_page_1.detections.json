@@ -1,0 +1,607 @@
+{
+  "total_detections": 19,
+  "detections_by_type": {
+    "splice block": 7,
+    "tap_4port": 10,
+    "tap_2port": 1,
+    "tap_8port": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.5699150562286377,
+      "bbox": [
+        5130.0,
+        1702.0,
+        5206.0,
+        1772.0
+      ],
+      "center": [
+        5168.0,
+        1737.0
+      ],
+      "area": 5320.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.5500720739364624,
+      "bbox": [
+        1889.0,
+        2402.0,
+        1975.0,
+        2461.0
+      ],
+      "center": [
+        1932.0,
+        2431.5
+      ],
+      "area": 5074.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.44062837958335876,
+      "bbox": [
+        6443.0,
+        3835.0,
+        6524.0,
+        3921.0
+      ],
+      "center": [
+        6483.5,
+        3878.0
+      ],
+      "area": 6966.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.43265578150749207,
+      "bbox": [
+        3423.0,
+        866.0,
+        3503.0,
+        939.0
+      ],
+      "center": [
+        3463.0,
+        902.5
+      ],
+      "area": 5840.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.42478132247924805,
+      "bbox": [
+        3045.0,
+        3390.0,
+        3143.0,
+        3455.0
+      ],
+      "center": [
+        3094.0,
+        3422.5
+      ],
+      "area": 6370.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3904610872268677,
+      "bbox": [
+        1486.0,
+        208.0,
+        1568.0,
+        266.0
+      ],
+      "center": [
+        1527.0,
+        237.0
+      ],
+      "area": 4756.0,
+      "associated_text": [
+        {
+          "text": "10801",
+          "distance": 28.396427324791915,
+          "confidence": 1.0
+        },
+        {
+          "text": "4",
+          "distance": 32.28568484814874,
+          "confidence": 1.0
+        },
+        {
+          "text": "10805",
+          "distance": 32.760309348997716,
+          "confidence": 1.0
+        },
+        {
+          "text": "8",
+          "distance": 49.048103271349284,
+          "confidence": 1.0
+        },
+        {
+          "text": "E48",
+          "distance": 49.44692558049537,
+          "confidence": 1.0
+        },
+        {
+          "text": "173'",
+          "distance": 50.74188532603491,
+          "confidence": 1.0
+        },
+        {
+          "text": "305",
+          "distance": 62.437486992982095,
+          "confidence": 1.0
+        },
+        {
+          "text": "309",
+          "distance": 63.2026678164687,
+          "confidence": 1.0
+        },
+        {
+          "text": "11",
+          "distance": 64.68207458035394,
+          "confidence": 1.0
+        },
+        {
+          "text": "17",
+          "distance": 67.62875631731968,
+          "confidence": 1.0
+        },
+        {
+          "text": "227'",
+          "distance": 68.76999738894001,
+          "confidence": 1.0
+        },
+        {
+          "text": "A47",
+          "distance": 78.47620082722514,
+          "confidence": 1.0
+        },
+        {
+          "text": "10809",
+          "distance": 80.0123916577262,
+          "confidence": 1.0
+        },
+        {
+          "text": "211'",
+          "distance": 80.18942333686007,
+          "confidence": 1.0
+        },
+        {
+          "text": "313",
+          "distance": 87.59115325372827,
+          "confidence": 1.0
+        },
+        {
+          "text": "1",
+          "distance": 91.06828627595294,
+          "confidence": 1.0
+        },
+        {
+          "text": "2",
+          "distance": 92.95703224665299,
+          "confidence": 1.0
+        },
+        {
+          "text": "23",
+          "distance": 93.52435838449729,
+          "confidence": 1.0
+        },
+        {
+          "text": "10800",
+          "distance": 94.68426707722604,
+          "confidence": 1.0
+        },
+        {
+          "text": "10804",
+          "distance": 95.95260997421184,
+          "confidence": 1.0
+        },
+        {
+          "text": "302",
+          "distance": 96.03981586714086,
+          "confidence": 1.0
+        },
+        {
+          "text": "Oran Road",
+          "distance": 96.92476341101857,
+          "confidence": 1.0
+        },
+        {
+          "text": "20",
+          "distance": 98.56850792076749,
+          "confidence": 1.0
+        },
+        {
+          "text": "300",
+          "distance": 99.72936512260817,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": "10801"
+    },
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.36850932240486145,
+      "bbox": [
+        4967.0,
+        3755.0,
+        5042.0,
+        3814.0
+      ],
+      "center": [
+        5004.5,
+        3784.5
+      ],
+      "area": 4425.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.36644044518470764,
+      "bbox": [
+        5086.0,
+        3975.0,
+        5174.0,
+        4053.0
+      ],
+      "center": [
+        5130.0,
+        4014.0
+      ],
+      "area": 6864.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3304009437561035,
+      "bbox": [
+        3139.0,
+        1175.0,
+        3229.0,
+        1225.0
+      ],
+      "center": [
+        3184.0,
+        1200.0
+      ],
+      "area": 4500.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.317228764295578,
+      "bbox": [
+        4719.0,
+        3757.0,
+        4828.0,
+        3859.0
+      ],
+      "center": [
+        4773.5,
+        3808.0
+      ],
+      "area": 11118.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3109346330165863,
+      "bbox": [
+        2038.0,
+        204.0,
+        2127.0,
+        244.0
+      ],
+      "center": [
+        2082.5,
+        224.0
+      ],
+      "area": 3560.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.29595986008644104,
+      "bbox": [
+        1381.0,
+        570.0,
+        1485.0,
+        630.0
+      ],
+      "center": [
+        1433.0,
+        600.0
+      ],
+      "area": 6240.0,
+      "associated_text": [
+        {
+          "text": "233",
+          "distance": 21.814682804859512,
+          "confidence": 1.0
+        },
+        {
+          "text": "237",
+          "distance": 35.561753467728266,
+          "confidence": 1.0
+        },
+        {
+          "text": "192'",
+          "distance": 36.97268941418581,
+          "confidence": 1.0
+        },
+        {
+          "text": "20",
+          "distance": 40.96007066258195,
+          "confidence": 1.0
+        },
+        {
+          "text": "232",
+          "distance": 53.436522906669104,
+          "confidence": 1.0
+        },
+        {
+          "text": "4",
+          "distance": 54.579874494762805,
+          "confidence": 1.0
+        },
+        {
+          "text": "229",
+          "distance": 55.08200140735259,
+          "confidence": 1.0
+        },
+        {
+          "text": "11",
+          "distance": 59.55495150174932,
+          "confidence": 1.0
+        },
+        {
+          "text": "236",
+          "distance": 65.54686001899245,
+          "confidence": 1.0
+        },
+        {
+          "text": "228",
+          "distance": 74.1505942978342,
+          "confidence": 1.0
+        },
+        {
+          "text": "241",
+          "distance": 74.36587263809612,
+          "confidence": 1.0
+        },
+        {
+          "text": "4",
+          "distance": 75.01927610762137,
+          "confidence": 1.0
+        },
+        {
+          "text": "187'",
+          "distance": 81.25125732575216,
+          "confidence": 1.0
+        },
+        {
+          "text": "216",
+          "distance": 84.6404272396175,
+          "confidence": 1.0
+        },
+        {
+          "text": "225",
+          "distance": 85.11655966134698,
+          "confidence": 1.0
+        },
+        {
+          "text": "23",
+          "distance": 86.68707050484042,
+          "confidence": 1.0
+        },
+        {
+          "text": "A",
+          "distance": 87.35465945186893,
+          "confidence": 1.0
+        },
+        {
+          "text": "158'",
+          "distance": 92.2552407758714,
+          "confidence": 1.0
+        },
+        {
+          "text": "212",
+          "distance": 96.67296720805469,
+          "confidence": 1.0
+        },
+        {
+          "text": "240",
+          "distance": 99.74698510161535,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": "233"
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2925643026828766,
+      "bbox": [
+        1756.0,
+        2275.0,
+        1837.0,
+        2345.0
+      ],
+      "center": [
+        1796.5,
+        2310.0
+      ],
+      "area": 5670.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2907898426055908,
+      "bbox": [
+        4335.0,
+        1591.0,
+        4408.0,
+        1688.0
+      ],
+      "center": [
+        4371.5,
+        1639.5
+      ],
+      "area": 7081.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.27790966629981995,
+      "bbox": [
+        2889.0,
+        3376.0,
+        2960.0,
+        3456.0
+      ],
+      "center": [
+        2924.5,
+        3416.0
+      ],
+      "area": 5680.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.2775726020336151,
+      "bbox": [
+        5143.0,
+        1882.0,
+        5229.0,
+        1945.0
+      ],
+      "center": [
+        5186.0,
+        1913.5
+      ],
+      "area": 5418.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.27505406737327576,
+      "bbox": [
+        5846.0,
+        3158.0,
+        5915.0,
+        3209.0
+      ],
+      "center": [
+        5880.5,
+        3183.5
+      ],
+      "area": 3519.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2732587456703186,
+      "bbox": [
+        2904.0,
+        1460.0,
+        2983.0,
+        1518.0
+      ],
+      "center": [
+        2943.5,
+        1489.0
+      ],
+      "area": 4582.0,
+      "associated_text": [
+        {
+          "text": "4",
+          "distance": 33.58788640946756,
+          "confidence": 1.0
+        },
+        {
+          "text": "10854",
+          "distance": 49.142945083869414,
+          "confidence": 1.0
+        },
+        {
+          "text": "20",
+          "distance": 52.37144834535389,
+          "confidence": 1.0
+        },
+        {
+          "text": "10900",
+          "distance": 57.5618625620395,
+          "confidence": 1.0
+        },
+        {
+          "text": "240'",
+          "distance": 65.37492602321463,
+          "confidence": 1.0
+        },
+        {
+          "text": "230'",
+          "distance": 69.06978326916075,
+          "confidence": 1.0
+        },
+        {
+          "text": "10904",
+          "distance": 81.88127718326312,
+          "confidence": 1.0
+        },
+        {
+          "text": "10850",
+          "distance": 85.1696312554273,
+          "confidence": 1.0
+        },
+        {
+          "text": "10700",
+          "distance": 92.32519120282645,
+          "confidence": 1.0
+        },
+        {
+          "text": "10903",
+          "distance": 95.9364291223168,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": "4"
+    },
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.26336586475372314,
+      "bbox": [
+        5688.0,
+        2666.0,
+        5758.0,
+        2726.0
+      ],
+      "center": [
+        5723.0,
+        2696.0
+      ],
+      "area": 4200.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "total_detections": 4,
+  "detections_by_type": {
+    "two way splitter": 1,
+    "splice block": 1,
+    "tap_4port": 2
+  },
+  "symbols": [
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.3150344491004944,
+      "bbox": [
+        873.0,
+        2596.0,
+        941.0,
+        2662.0
+      ],
+      "center": [
+        907.0,
+        2629.0
+      ],
+      "area": 4488.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.3065876364707947,
+      "bbox": [
+        1808.0,
+        3704.0,
+        1876.0,
+        3801.0
+      ],
+      "center": [
+        1842.0,
+        3752.5
+      ],
+      "area": 6596.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2901107966899872,
+      "bbox": [
+        2146.0,
+        3978.0,
+        2213.0,
+        4054.0
+      ],
+      "center": [
+        2179.5,
+        4016.0
+      ],
+      "area": 5092.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.27653881907463074,
+      "bbox": [
+        831.0,
+        2661.0,
+        913.0,
+        2746.0
+      ],
+      "center": [
+        872.0,
+        2703.5
+      ],
+      "area": 6970.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

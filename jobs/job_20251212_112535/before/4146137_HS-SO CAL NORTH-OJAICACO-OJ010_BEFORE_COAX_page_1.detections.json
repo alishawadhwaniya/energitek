@@ -1,0 +1,210 @@
+{
+  "total_detections": 11,
+  "detections_by_type": {
+    "tap_2port": 3,
+    "two way splitter": 1,
+    "90V powersupply": 1,
+    "tap_4port": 4,
+    "tap_8port": 2
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.7112292051315308,
+      "bbox": [
+        5158.0,
+        1414.0,
+        5240.0,
+        1499.0
+      ],
+      "center": [
+        5199.0,
+        1456.5
+      ],
+      "area": 6970.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.6001002788543701,
+      "bbox": [
+        3802.0,
+        1453.0,
+        3909.0,
+        1564.0
+      ],
+      "center": [
+        3855.5,
+        1508.5
+      ],
+      "area": 11877.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "90V powersupply",
+      "confidence": 0.5926918983459473,
+      "bbox": [
+        2222.0,
+        1096.0,
+        2489.0,
+        1365.0
+      ],
+      "center": [
+        2355.5,
+        1230.5
+      ],
+      "area": 71823.0,
+      "associated_text": [
+        {
+          "text": "4",
+          "distance": 43.06474304880171,
+          "confidence": 1.0
+        },
+        {
+          "text": "85'",
+          "distance": 95.54942646427212,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.4978303909301758,
+      "bbox": [
+        1666.0,
+        894.0,
+        1814.0,
+        966.0
+      ],
+      "center": [
+        1740.0,
+        930.0
+      ],
+      "area": 10656.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.47642025351524353,
+      "bbox": [
+        4616.0,
+        1451.0,
+        4711.0,
+        1551.0
+      ],
+      "center": [
+        4663.5,
+        1501.0
+      ],
+      "area": 9500.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.4398951530456543,
+      "bbox": [
+        3020.0,
+        1450.0,
+        3123.0,
+        1548.0
+      ],
+      "center": [
+        3071.5,
+        1499.0
+      ],
+      "area": 10094.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.3536683917045593,
+      "bbox": [
+        1215.0,
+        4022.0,
+        1309.0,
+        4114.0
+      ],
+      "center": [
+        1262.0,
+        4068.0
+      ],
+      "area": 8648.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2984007000923157,
+      "bbox": [
+        2293.0,
+        4187.0,
+        2380.0,
+        4254.0
+      ],
+      "center": [
+        2336.5,
+        4220.5
+      ],
+      "area": 5829.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.2937798798084259,
+      "bbox": [
+        1296.0,
+        3236.0,
+        1381.0,
+        3335.0
+      ],
+      "center": [
+        1338.5,
+        3285.5
+      ],
+      "area": 8415.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2931939363479614,
+      "bbox": [
+        4709.0,
+        2719.0,
+        4816.0,
+        2804.0
+      ],
+      "center": [
+        4762.5,
+        2761.5
+      ],
+      "area": 9095.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.2560631334781647,
+      "bbox": [
+        2308.0,
+        1442.0,
+        2401.0,
+        1532.0
+      ],
+      "center": [
+        2354.5,
+        1487.0
+      ],
+      "area": 8370.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

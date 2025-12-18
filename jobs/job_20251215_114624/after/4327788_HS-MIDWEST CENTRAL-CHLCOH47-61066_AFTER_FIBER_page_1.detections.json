@@ -1,0 +1,25 @@
+{
+  "total_detections": 1,
+  "detections_by_type": {
+    "dual amplifier": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "dual amplifier",
+      "confidence": 0.2968926727771759,
+      "bbox": [
+        4277.0,
+        2721.0,
+        4408.0,
+        2868.0
+      ],
+      "center": [
+        4342.5,
+        2794.5
+      ],
+      "area": 19257.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

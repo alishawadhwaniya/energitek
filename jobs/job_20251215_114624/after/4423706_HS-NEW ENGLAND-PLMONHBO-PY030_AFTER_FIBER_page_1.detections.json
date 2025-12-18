@@ -1,0 +1,77 @@
+{
+  "total_detections": 4,
+  "detections_by_type": {
+    "dc12": 3,
+    "1x1node": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.7800052165985107,
+      "bbox": [
+        930.0,
+        3357.0,
+        1163.0,
+        3553.0
+      ],
+      "center": [
+        1046.5,
+        3455.0
+      ],
+      "area": 45668.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.6736319065093994,
+      "bbox": [
+        1133.0,
+        3406.0,
+        1368.0,
+        3610.0
+      ],
+      "center": [
+        1250.5,
+        3508.0
+      ],
+      "area": 47940.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.5416702628135681,
+      "bbox": [
+        2196.0,
+        3716.0,
+        2424.0,
+        3910.0
+      ],
+      "center": [
+        2310.0,
+        3813.0
+      ],
+      "area": 44232.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.537558913230896,
+      "bbox": [
+        1414.0,
+        2445.0,
+        1778.0,
+        3293.0
+      ],
+      "center": [
+        1596.0,
+        2869.0
+      ],
+      "area": 308672.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

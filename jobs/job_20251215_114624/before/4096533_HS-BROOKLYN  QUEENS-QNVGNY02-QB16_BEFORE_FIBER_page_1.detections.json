@@ -1,0 +1,111 @@
+{
+  "total_detections": 6,
+  "detections_by_type": {
+    "tap_4port": 3,
+    "tap_2port": 3
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.6469805240631104,
+      "bbox": [
+        4148.0,
+        3233.0,
+        4376.0,
+        3417.0
+      ],
+      "center": [
+        4262.0,
+        3325.0
+      ],
+      "area": 41952.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.43945905566215515,
+      "bbox": [
+        2881.0,
+        1809.0,
+        3054.0,
+        1993.0
+      ],
+      "center": [
+        2967.5,
+        1901.0
+      ],
+      "area": 31832.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.4232978820800781,
+      "bbox": [
+        4535.0,
+        1990.0,
+        4716.0,
+        2151.0
+      ],
+      "center": [
+        4625.5,
+        2070.5
+      ],
+      "area": 29141.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.40255632996559143,
+      "bbox": [
+        4089.0,
+        2784.0,
+        4386.0,
+        3071.0
+      ],
+      "center": [
+        4237.5,
+        2927.5
+      ],
+      "area": 85239.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3490413427352905,
+      "bbox": [
+        4464.0,
+        2757.0,
+        4694.0,
+        2941.0
+      ],
+      "center": [
+        4579.0,
+        2849.0
+      ],
+      "area": 42320.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.2725173830986023,
+      "bbox": [
+        4344.0,
+        2295.0,
+        4609.0,
+        2574.0
+      ],
+      "center": [
+        4476.5,
+        2434.5
+      ],
+      "area": 73935.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

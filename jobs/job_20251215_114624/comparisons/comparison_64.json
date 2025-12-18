@@ -1,0 +1,42 @@
+{
+  "total_changes": 1,
+  "changes_by_type": {
+    "removed": 1
+  },
+  "changes_by_callout": {
+    "REMOVE_SPLITTER": 1
+  },
+  "changes": [
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        1168.0,
+        1505.5
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.3203887939453125,
+        "bbox": [
+          1131.0,
+          1477.0,
+          1205.0,
+          1534.0
+        ],
+        "center": [
+          1168.0,
+          1505.5
+        ],
+        "area": 4218.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    }
+  ]
+}

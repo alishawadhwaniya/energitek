@@ -1,0 +1,61 @@
+{
+  "total_detections": 3,
+  "detections_by_type": {
+    "1x1node": 1,
+    "splice block": 1,
+    "tap_4port": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.4652351140975952,
+      "bbox": [
+        2572.0,
+        2821.0,
+        3066.0,
+        3328.0
+      ],
+      "center": [
+        2819.0,
+        3074.5
+      ],
+      "area": 250458.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "splice block",
+      "confidence": 0.37064462900161743,
+      "bbox": [
+        4031.0,
+        3059.0,
+        4133.0,
+        3145.0
+      ],
+      "center": [
+        4082.0,
+        3102.0
+      ],
+      "area": 8772.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2719717025756836,
+      "bbox": [
+        5854.0,
+        665.0,
+        5998.0,
+        733.0
+      ],
+      "center": [
+        5926.0,
+        699.0
+      ],
+      "area": 9792.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

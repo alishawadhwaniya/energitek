@@ -1,0 +1,77 @@
+{
+  "total_detections": 4,
+  "detections_by_type": {
+    "90V powersupply": 1,
+    "tap_4port": 3
+  },
+  "symbols": [
+    {
+      "symbol_type": "90V powersupply",
+      "confidence": 0.5374165177345276,
+      "bbox": [
+        4112.0,
+        2098.0,
+        4348.0,
+        2355.0
+      ],
+      "center": [
+        4230.0,
+        2226.5
+      ],
+      "area": 60652.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.4806476831436157,
+      "bbox": [
+        1194.0,
+        3014.0,
+        1289.0,
+        3094.0
+      ],
+      "center": [
+        1241.5,
+        3054.0
+      ],
+      "area": 7600.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.4441079795360565,
+      "bbox": [
+        916.0,
+        2567.0,
+        996.0,
+        2643.0
+      ],
+      "center": [
+        956.0,
+        2605.0
+      ],
+      "area": 6080.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3914906978607178,
+      "bbox": [
+        3213.0,
+        2904.0,
+        3321.0,
+        2984.0
+      ],
+      "center": [
+        3267.0,
+        2944.0
+      ],
+      "area": 8640.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

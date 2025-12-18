@@ -1,0 +1,43 @@
+{
+  "total_detections": 2,
+  "detections_by_type": {
+    "1x1node": 1,
+    "dual amplifier": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.41463702917099,
+      "bbox": [
+        3074.0,
+        2574.0,
+        3403.0,
+        3014.0
+      ],
+      "center": [
+        3238.5,
+        2794.0
+      ],
+      "area": 144760.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dual amplifier",
+      "confidence": 0.38910624384880066,
+      "bbox": [
+        3460.0,
+        2319.0,
+        3617.0,
+        2487.0
+      ],
+      "center": [
+        3538.5,
+        2403.0
+      ],
+      "area": 26376.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

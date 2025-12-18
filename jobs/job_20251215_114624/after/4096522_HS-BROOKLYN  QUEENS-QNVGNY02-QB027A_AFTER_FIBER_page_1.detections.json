@@ -1,0 +1,77 @@
+{
+  "total_detections": 4,
+  "detections_by_type": {
+    "tap_2port": 3,
+    "tap_8port": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.5553073883056641,
+      "bbox": [
+        2287.0,
+        3751.0,
+        2581.0,
+        4050.0
+      ],
+      "center": [
+        2434.0,
+        3900.5
+      ],
+      "area": 87906.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.533097505569458,
+      "bbox": [
+        2761.0,
+        3390.0,
+        3063.0,
+        3677.0
+      ],
+      "center": [
+        2912.0,
+        3533.5
+      ],
+      "area": 86674.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.46667608618736267,
+      "bbox": [
+        1207.0,
+        2250.0,
+        1437.0,
+        2474.0
+      ],
+      "center": [
+        1322.0,
+        2362.0
+      ],
+      "area": 51520.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.30212077498435974,
+      "bbox": [
+        3253.0,
+        3597.0,
+        3474.0,
+        3750.0
+      ],
+      "center": [
+        3363.5,
+        3673.5
+      ],
+      "area": 33813.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "total_detections": 10,
+  "detections_by_type": {
+    "tap_4port": 5,
+    "tap_2port": 3,
+    "tap_8port": 1,
+    "two way splitter": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.46476513147354126,
+      "bbox": [
+        4099.0,
+        3427.0,
+        4164.0,
+        3504.0
+      ],
+      "center": [
+        4131.5,
+        3465.5
+      ],
+      "area": 5005.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.35658732056617737,
+      "bbox": [
+        1630.0,
+        4471.0,
+        1692.0,
+        4547.0
+      ],
+      "center": [
+        1661.0,
+        4509.0
+      ],
+      "area": 4712.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.35461854934692383,
+      "bbox": [
+        4613.0,
+        4130.0,
+        4683.0,
+        4264.0
+      ],
+      "center": [
+        4648.0,
+        4197.0
+      ],
+      "area": 9380.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.3543974757194519,
+      "bbox": [
+        2580.0,
+        3809.0,
+        2671.0,
+        3937.0
+      ],
+      "center": [
+        2625.5,
+        3873.0
+      ],
+      "area": 11648.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.3293757140636444,
+      "bbox": [
+        2301.0,
+        5067.0,
+        2356.0,
+        5136.0
+      ],
+      "center": [
+        2328.5,
+        5101.5
+      ],
+      "area": 3795.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.31976407766342163,
+      "bbox": [
+        4122.0,
+        1925.0,
+        4254.0,
+        2056.0
+      ],
+      "center": [
+        4188.0,
+        1990.5
+      ],
+      "area": 17292.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "two way splitter",
+      "confidence": 0.291153222322464,
+      "bbox": [
+        1624.0,
+        1507.0,
+        1694.0,
+        1568.0
+      ],
+      "center": [
+        1659.0,
+        1537.5
+      ],
+      "area": 4270.0,
+      "associated_text": [
+        {
+          "text": "11",
+          "distance": 8.43516847066903,
+          "confidence": 1.0
+        },
+        {
+          "text": "3",
+          "distance": 40.42599893251103,
+          "confidence": 1.0
+        },
+        {
+          "text": "980",
+          "distance": 58.21027980101902,
+          "confidence": 1.0
+        },
+        {
+          "text": "81'",
+          "distance": 62.891145619346254,
+          "confidence": 1.0
+        },
+        {
+          "text": "73'",
+          "distance": 68.44636315088114,
+          "confidence": 1.0
+        },
+        {
+          "text": "75",
+          "distance": 81.17985561307736,
+          "confidence": 1.0
+        },
+        {
+          "text": "985",
+          "distance": 88.4542973511351,
+          "confidence": 1.0
+        },
+        {
+          "text": "970",
+          "distance": 89.78421127991277,
+          "confidence": 1.0
+        },
+        {
+          "text": "E9",
+          "distance": 90.38207148422852,
+          "confidence": 1.0
+        },
+        {
+          "text": "8",
+          "distance": 92.3465840119603,
+          "confidence": 1.0
+        },
+        {
+          "text": "975",
+          "distance": 96.23240115716796,
+          "confidence": 1.0
+        },
+        {
+          "text": "20",
+          "distance": 97.13833196545453,
+          "confidence": 1.0
+        },
+        {
+          "text": "8",
+          "distance": 97.56811655010712,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2780526876449585,
+      "bbox": [
+        1142.0,
+        2226.0,
+        1226.0,
+        2323.0
+      ],
+      "center": [
+        1184.0,
+        2274.5
+      ],
+      "area": 8148.0,
+      "associated_text": [
+        {
+          "text": "109'",
+          "distance": 23.442856836403028,
+          "confidence": 1.0
+        },
+        {
+          "text": "0",
+          "distance": 58.756864388203624,
+          "confidence": 1.0
+        },
+        {
+          "text": "14",
+          "distance": 62.130266692620516,
+          "confidence": 1.0
+        },
+        {
+          "text": "11",
+          "distance": 66.53776741850191,
+          "confidence": 1.0
+        },
+        {
+          "text": "1",
+          "distance": 68.19440382294601,
+          "confidence": 1.0
+        },
+        {
+          "text": "135'",
+          "distance": 83.6074844608032,
+          "confidence": 1.0
+        },
+        {
+          "text": "1",
+          "distance": 89.22309738499136,
+          "confidence": 1.0
+        },
+        {
+          "text": "20",
+          "distance": 93.52283474442183,
+          "confidence": 1.0
+        },
+        {
+          "text": "2",
+          "distance": 99.69286047073744,
+          "confidence": 1.0
+        }
+      ],
+      "equipment_value": "109"
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2682887017726898,
+      "bbox": [
+        3919.0,
+        2955.0,
+        3998.0,
+        3068.0
+      ],
+      "center": [
+        3958.5,
+        3011.5
+      ],
+      "area": 8927.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.25739210844039917,
+      "bbox": [
+        3870.0,
+        2313.0,
+        3928.0,
+        2417.0
+      ],
+      "center": [
+        3899.0,
+        2365.0
+      ],
+      "area": 6032.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "total_changes": 3,
+  "changes_by_type": {
+    "removed": 1,
+    "added": 2
+  },
+  "changes_by_callout": {
+    "REMOVE_SPLITTER": 1,
+    "ADD_TERM": 2
+  },
+  "changes": [
+    {
+      "change_type": "removed",
+      "equipment_type": "splitter",
+      "location": [
+        5408.0,
+        3935.0
+      ],
+      "callout": "REMOVE_SPLITTER",
+      "notes": [
+        "Remove splitter"
+      ],
+      "before_symbol": {
+        "symbol_type": "two way splitter",
+        "confidence": 0.3574623763561249,
+        "bbox": [
+          5372.0,
+          3904.0,
+          5444.0,
+          3966.0
+        ],
+        "center": [
+          5408.0,
+          3935.0
+        ],
+        "area": 4464.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "after_symbol": null,
+      "confidence": 1.0
+    },
+    {
+      "change_type": "added",
+      "equipment_type": "terminator",
+      "location": [
+        2468.5,
+        996.0
+      ],
+      "callout": "ADD_TERM",
+      "notes": [
+        "Add terminator"
+      ],
+      "before_symbol": null,
+      "after_symbol": {
+        "symbol_type": "terminator",
+        "confidence": 0.37129130959510803,
+        "bbox": [
+          2433.0,
+          964.0,
+          2504.0,
+          1028.0
+        ],
+        "center": [
+          2468.5,
+          996.0
+        ],
+        "area": 4544.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "confidence": 1.0
+    },
+    {
+      "change_type": "added",
+      "equipment_type": "terminator",
+      "location": [
+        2628.0,
+        1821.0
+      ],
+      "callout": "ADD_TERM",
+      "notes": [
+        "Add terminator"
+      ],
+      "before_symbol": null,
+      "after_symbol": {
+        "symbol_type": "terminator",
+        "confidence": 0.30480054020881653,
+        "bbox": [
+          2595.0,
+          1786.0,
+          2661.0,
+          1856.0
+        ],
+        "center": [
+          2628.0,
+          1821.0
+        ],
+        "area": 4620.0,
+        "associated_text": [],
+        "equipment_value": null
+      },
+      "confidence": 1.0
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "total_detections": 5,
+  "detections_by_type": {
+    "dc12": 4,
+    "1x1node": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.7853317260742188,
+      "bbox": [
+        1841.0,
+        4063.0,
+        2131.0,
+        4295.0
+      ],
+      "center": [
+        1986.0,
+        4179.0
+      ],
+      "area": 67280.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.7741668224334717,
+      "bbox": [
+        549.0,
+        3682.0,
+        826.0,
+        3920.0
+      ],
+      "center": [
+        687.5,
+        3801.0
+      ],
+      "area": 65926.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.7591996192932129,
+      "bbox": [
+        297.0,
+        3617.0,
+        577.0,
+        3869.0
+      ],
+      "center": [
+        437.0,
+        3743.0
+      ],
+      "area": 70560.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.6568191051483154,
+      "bbox": [
+        772.0,
+        2441.0,
+        1406.0,
+        3523.0
+      ],
+      "center": [
+        1089.0,
+        2982.0
+      ],
+      "area": 685988.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.37185028195381165,
+      "bbox": [
+        1583.0,
+        3994.0,
+        1875.0,
+        4252.0
+      ],
+      "center": [
+        1729.0,
+        4123.0
+      ],
+      "area": 75336.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

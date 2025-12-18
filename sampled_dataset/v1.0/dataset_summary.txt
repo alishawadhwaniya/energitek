@@ -1,0 +1,26 @@
+Dataset Version: v1.0
+Total Images: 214
+Created: 2025-12-15 12:30:29.276262
+
+=== Distribution ===
+pdf_type
+after     107
+before    107
+
+=== Complexity Distribution ===
+complexity_bin
+low          54
+very_high    54
+medium       53
+high         53
+
+=== Statistics ===
+       edge_density  text_density  complexity_score
+count    214.000000    214.000000        214.000000
+mean       0.012701      0.087172        160.964579
+std        0.007772      0.128201         80.456008
+min        0.004779      0.003000         70.570000
+25%        0.007670      0.009575        106.050000
+50%        0.009867      0.024850        139.035000
+75%        0.014903      0.101975        182.462500
+max        0.049606      0.620000        543.960000

@@ -1,0 +1,43 @@
+{
+  "total_detections": 2,
+  "detections_by_type": {
+    "tap_4port": 1,
+    "60V powersupply": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.5351582765579224,
+      "bbox": [
+        3570.0,
+        2689.0,
+        3896.0,
+        2891.0
+      ],
+      "center": [
+        3733.0,
+        2790.0
+      ],
+      "area": 65852.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "60V powersupply",
+      "confidence": 0.3694283664226532,
+      "bbox": [
+        3180.0,
+        2250.0,
+        3681.0,
+        2719.0
+      ],
+      "center": [
+        3430.5,
+        2484.5
+      ],
+      "area": 234969.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

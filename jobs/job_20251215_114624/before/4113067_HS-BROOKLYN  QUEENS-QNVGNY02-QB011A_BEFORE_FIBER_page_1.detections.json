@@ -1,0 +1,25 @@
+{
+  "total_detections": 1,
+  "detections_by_type": {
+    "tap_2port": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_2port",
+      "confidence": 0.2586980164051056,
+      "bbox": [
+        2758.0,
+        2924.0,
+        2878.0,
+        3042.0
+      ],
+      "center": [
+        2818.0,
+        2983.0
+      ],
+      "area": 14160.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

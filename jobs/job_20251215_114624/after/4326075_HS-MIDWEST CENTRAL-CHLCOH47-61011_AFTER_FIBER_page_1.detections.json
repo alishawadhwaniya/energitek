@@ -1,0 +1,147 @@
+{
+  "total_detections": 8,
+  "detections_by_type": {
+    "1x1node": 1,
+    "dc12": 4,
+    "dc8": 2,
+    "60V powersupply": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.8504788279533386,
+      "bbox": [
+        1251.0,
+        613.0,
+        1878.0,
+        1860.0
+      ],
+      "center": [
+        1564.5,
+        1236.5
+      ],
+      "area": 781869.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.7746110558509827,
+      "bbox": [
+        2346.0,
+        3301.0,
+        2685.0,
+        3571.0
+      ],
+      "center": [
+        2515.5,
+        3436.0
+      ],
+      "area": 91530.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.7331314086914062,
+      "bbox": [
+        2046.0,
+        3235.0,
+        2377.0,
+        3510.0
+      ],
+      "center": [
+        2211.5,
+        3372.5
+      ],
+      "area": 91025.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc8",
+      "confidence": 0.4990558624267578,
+      "bbox": [
+        3812.0,
+        3455.0,
+        4041.0,
+        3705.0
+      ],
+      "center": [
+        3926.5,
+        3580.0
+      ],
+      "area": 57250.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc8",
+      "confidence": 0.45726945996284485,
+      "bbox": [
+        1798.0,
+        3009.0,
+        2013.0,
+        3234.0
+      ],
+      "center": [
+        1905.5,
+        3121.5
+      ],
+      "area": 48375.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.35964980721473694,
+      "bbox": [
+        3801.0,
+        3456.0,
+        4040.0,
+        3708.0
+      ],
+      "center": [
+        3920.5,
+        3582.0
+      ],
+      "area": 60228.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.32898759841918945,
+      "bbox": [
+        1796.0,
+        3012.0,
+        1995.0,
+        3228.0
+      ],
+      "center": [
+        1895.5,
+        3120.0
+      ],
+      "area": 42984.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "60V powersupply",
+      "confidence": 0.2868815064430237,
+      "bbox": [
+        1253.0,
+        657.0,
+        1811.0,
+        1471.0
+      ],
+      "center": [
+        1532.0,
+        1064.0
+      ],
+      "area": 454212.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

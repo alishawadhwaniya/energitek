@@ -1,0 +1,79 @@
+{
+  "total_detections": 4,
+  "detections_by_type": {
+    "1x1node": 1,
+    "60V powersupply": 1,
+    "tap_4port": 1,
+    "dual amplifier": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.6889693737030029,
+      "bbox": [
+        4071.0,
+        2031.0,
+        4648.0,
+        3027.0
+      ],
+      "center": [
+        4359.5,
+        2529.0
+      ],
+      "area": 574692.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "60V powersupply",
+      "confidence": 0.3831254839897156,
+      "bbox": [
+        4115.0,
+        2053.0,
+        4647.0,
+        2717.0
+      ],
+      "center": [
+        4381.0,
+        2385.0
+      ],
+      "area": 353248.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3439599275588989,
+      "bbox": [
+        1413.0,
+        1669.0,
+        1670.0,
+        1909.0
+      ],
+      "center": [
+        1541.5,
+        1789.0
+      ],
+      "area": 61680.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dual amplifier",
+      "confidence": 0.3239034414291382,
+      "bbox": [
+        4026.0,
+        3669.0,
+        4210.0,
+        3860.0
+      ],
+      "center": [
+        4118.0,
+        3764.5
+      ],
+      "area": 35144.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

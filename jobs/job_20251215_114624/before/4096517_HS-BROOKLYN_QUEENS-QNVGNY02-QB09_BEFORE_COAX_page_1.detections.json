@@ -1,0 +1,129 @@
+{
+  "total_detections": 7,
+  "detections_by_type": {
+    "tap_4port": 5,
+    "dc8": 1,
+    "line extender": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.4658767580986023,
+      "bbox": [
+        2627.0,
+        3754.0,
+        2716.0,
+        3864.0
+      ],
+      "center": [
+        2671.5,
+        3809.0
+      ],
+      "area": 9790.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc8",
+      "confidence": 0.40354597568511963,
+      "bbox": [
+        2413.0,
+        3509.0,
+        2516.0,
+        3613.0
+      ],
+      "center": [
+        2464.5,
+        3561.0
+      ],
+      "area": 10712.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.37711045145988464,
+      "bbox": [
+        3298.0,
+        1884.0,
+        3379.0,
+        1938.0
+      ],
+      "center": [
+        3338.5,
+        1911.0
+      ],
+      "area": 4374.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3294827342033386,
+      "bbox": [
+        2000.0,
+        3167.0,
+        2083.0,
+        3256.0
+      ],
+      "center": [
+        2041.5,
+        3211.5
+      ],
+      "area": 7387.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.3047013282775879,
+      "bbox": [
+        2992.0,
+        4154.0,
+        3106.0,
+        4326.0
+      ],
+      "center": [
+        3049.0,
+        4240.0
+      ],
+      "area": 19608.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.2745131850242615,
+      "bbox": [
+        548.0,
+        4331.0,
+        648.0,
+        4406.0
+      ],
+      "center": [
+        598.0,
+        4368.5
+      ],
+      "area": 7500.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "line extender",
+      "confidence": 0.2603180408477783,
+      "bbox": [
+        2633.0,
+        2880.0,
+        2717.0,
+        2971.0
+      ],
+      "center": [
+        2675.0,
+        2925.5
+      ],
+      "area": 7644.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

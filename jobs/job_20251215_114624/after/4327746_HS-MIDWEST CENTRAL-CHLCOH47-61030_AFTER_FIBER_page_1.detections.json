@@ -1,0 +1,114 @@
+{
+  "total_detections": 6,
+  "detections_by_type": {
+    "tap_8port": 1,
+    "tap_4port": 1,
+    "dc12": 2,
+    "1x1node": 1,
+    "dc8": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.5331242680549622,
+      "bbox": [
+        2389.0,
+        2215.0,
+        2628.0,
+        2468.0
+      ],
+      "center": [
+        2508.5,
+        2341.5
+      ],
+      "area": 60467.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "tap_4port",
+      "confidence": 0.49951934814453125,
+      "bbox": [
+        2876.0,
+        3801.0,
+        3060.0,
+        3926.0
+      ],
+      "center": [
+        2968.0,
+        3863.5
+      ],
+      "area": 23000.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.4932999014854431,
+      "bbox": [
+        1578.0,
+        2791.0,
+        1781.0,
+        2990.0
+      ],
+      "center": [
+        1679.5,
+        2890.5
+      ],
+      "area": 40397.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc12",
+      "confidence": 0.4418526589870453,
+      "bbox": [
+        770.0,
+        3607.0,
+        970.0,
+        3822.0
+      ],
+      "center": [
+        870.0,
+        3714.5
+      ],
+      "area": 43000.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.34631866216659546,
+      "bbox": [
+        2313.0,
+        3743.0,
+        3090.0,
+        4477.0
+      ],
+      "center": [
+        2701.5,
+        4110.0
+      ],
+      "area": 570318.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "dc8",
+      "confidence": 0.29873526096343994,
+      "bbox": [
+        1588.0,
+        2967.0,
+        1781.0,
+        3183.0
+      ],
+      "center": [
+        1684.5,
+        3075.0
+      ],
+      "area": 41688.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}

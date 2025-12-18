@@ -1,0 +1,43 @@
+{
+  "total_detections": 2,
+  "detections_by_type": {
+    "tap_8port": 1,
+    "1x1node": 1
+  },
+  "symbols": [
+    {
+      "symbol_type": "tap_8port",
+      "confidence": 0.5477024912834167,
+      "bbox": [
+        4571.0,
+        3536.0,
+        4779.0,
+        3730.0
+      ],
+      "center": [
+        4675.0,
+        3633.0
+      ],
+      "area": 40352.0,
+      "associated_text": [],
+      "equipment_value": null
+    },
+    {
+      "symbol_type": "1x1node",
+      "confidence": 0.26548436284065247,
+      "bbox": [
+        2213.0,
+        2909.0,
+        3093.0,
+        3388.0
+      ],
+      "center": [
+        2653.0,
+        3148.5
+      ],
+      "area": 421520.0,
+      "associated_text": [],
+      "equipment_value": null
+    }
+  ]
+}
